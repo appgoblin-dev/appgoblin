@@ -626,10 +626,5 @@
 				</p>
 			</div>
 		</div>
-
-		<p class="mt-8 text-sm opacity-80">
-			Data also available via the <a href="http://localhost:5173/api-docs">AppGoblin MCP and API</a>
-			(<code>{'/api/v1/companies/{company_domain}'}</code>).
-		</p>
 	</div>
 </div>
