@@ -23,6 +23,7 @@ from config import (
     get_logger,
 )
 from dbcon.queries import (
+    get_ad_explorer_creatives,
     get_sdk,
     get_sdk_export,
     get_sdk_pattern_export,
@@ -34,8 +35,10 @@ logger = get_logger(__name__)
 EXPORT_S3_CONFIG_KEY = "s3-signed-downloads"
 SMTP_CONFIG_KEY = "smtp"
 APP_EXPLORER_EXPORT_PREFIX = "user-reports/app-explorer"
+AD_EXPLORER_EXPORT_PREFIX = "user-reports/ad-explorer"
 SDK_PATTERN_EXPORT_PREFIX = "user-reports/sdk-patterns"
 APP_EXPLORER_EXPORT_ROW_LIMIT = 2147483647
+AD_EXPLORER_EXPORT_ROW_LIMIT = 2147483647
 APP_EXPLORER_EXPORT_URL_TTL_SECONDS = 7 * 24 * 60 * 60
 
 
@@ -81,6 +84,8 @@ def build_export_filename(
     short_id = report_id[:8]
     if report_type == "sdk-patterns":
         return f"sdk-pattern-{date_part}-{short_id}.csv"
+    if report_type == "ad-explorer":
+        return f"ad-explorer-{date_part}-{short_id}.csv"
     if report_type == "sdks":
         sdk_part = (
             f"{_safe_filename_label(report_label)}-sdk" if report_label else "sdk"
@@ -93,11 +98,11 @@ def build_export_s3_key(
     report_id: str, report_type: str = "app-explorer", report_label: str | None = None
 ) -> str:
     """Build the object key for a generated report."""
-    prefix = (
-        SDK_PATTERN_EXPORT_PREFIX
-        if report_type == "sdk-patterns"
-        else APP_EXPLORER_EXPORT_PREFIX
-    )
+    prefixes = {
+        "sdk-patterns": SDK_PATTERN_EXPORT_PREFIX,
+        "ad-explorer": AD_EXPLORER_EXPORT_PREFIX,
+    }
+    prefix = prefixes.get(report_type, APP_EXPLORER_EXPORT_PREFIX)
     filename = build_export_filename(report_id, report_type, report_label)
     return f"{prefix}/{report_id}/{filename}"
 
@@ -204,7 +209,10 @@ def send_report_ready_email(
     message = EmailMessage()
     message["From"] = f"{from_name} <{from_address}>"
     message["To"] = recipient_email
-    report_label = "SDK pattern" if report_type == "sdk-patterns" else "App Explorer"
+    report_label = {
+        "sdk-patterns": "SDK pattern",
+        "ad-explorer": "Ad Explorer",
+    }.get(report_type, "App Explorer")
     message["Subject"] = f"AppGoblin {report_label} CSV export is ready"
 
     text_body = (
@@ -283,6 +291,26 @@ def create_crossfilter_export_csv(state: State, payload: dict) -> tuple[bytes, i
     return buffer.getvalue().encode("utf-8"), len(apps_df.index)
 
 
+def create_ad_explorer_export_csv(state: State, payload: dict) -> tuple[bytes, int]:
+    """Run the full filtered Ad Explorer query and serialize it to CSV."""
+    creatives_df = get_ad_explorer_creatives(
+        state=state,
+        publisher_country=payload.get("publisher_country"),
+        publisher_category=payload.get("publisher_category"),
+        advertiser_country=payload.get("advertiser_country"),
+        advertiser_category=payload.get("advertiser_category"),
+        last_seen_after=payload.get("last_seen_after"),
+        mmp_company=payload.get("mmp_company"),
+        host_company=payload.get("host_company"),
+        ad_company=payload.get("ad_company"),
+        limit=AD_EXPLORER_EXPORT_ROW_LIMIT,
+        max_limit=AD_EXPLORER_EXPORT_ROW_LIMIT,
+    )
+    buffer = io.StringIO()
+    creatives_df.to_csv(buffer, index=False)
+    return buffer.getvalue().encode("utf-8"), len(creatives_df.index)
+
+
 def create_sdk_pattern_export_csv(state: State, pattern: str) -> tuple[bytes, int]:
     """Run an unrestricted SDK pattern query and serialize it to CSV."""
     apps_df = get_sdk_pattern_export(state, pattern)
@@ -333,6 +361,46 @@ def run_app_explorer_export_job(
     except Exception:
         logger.exception(
             "Failed app explorer export %s for %s",
+            report_id,
+            recipient_email,
+        )
+
+
+def run_ad_explorer_export_job(
+    *, state: State, payload: dict, recipient_email: str, report_id: str, user_id: int
+) -> None:
+    """Generate, upload, and email an Ad Explorer CSV report."""
+    try:
+        csv_bytes, row_count = create_ad_explorer_export_csv(state, payload)
+        download_url, s3_key = upload_report_csv(
+            csv_bytes, report_id, report_type="ad-explorer"
+        )
+        store_generated_report(
+            state=state,
+            user_id=user_id,
+            s3_key=s3_key,
+            payload=payload,
+            row_count=row_count,
+            report_name=(
+                f"Ad Explorer CSV export {datetime.now(UTC).strftime('%Y-%m-%d')}"
+            ),
+        )
+        send_report_ready_email(
+            recipient_email=recipient_email,
+            download_url=download_url,
+            report_id=report_id,
+            row_count=row_count,
+            report_type="ad-explorer",
+        )
+        logger.info(
+            "Completed Ad Explorer export %s for %s with %s rows",
+            report_id,
+            recipient_email,
+            row_count,
+        )
+    except Exception:
+        logger.exception(
+            "Failed Ad Explorer export %s for %s",
             report_id,
             recipient_email,
         )

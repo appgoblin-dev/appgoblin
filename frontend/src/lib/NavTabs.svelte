@@ -1,6 +1,7 @@
 <script lang="ts">
 	import { page } from '$app/state';
 	import ChevronDown from '@lucide/svelte/icons/chevron-down';
+	import Crown from '@lucide/svelte/icons/crown';
 
 	const topBarFont = 'text-xs md:text-base hover:';
 	const topBarHighlightedFont = 'text-xs md:text-base ';
@@ -73,25 +74,32 @@
 			<div class={myDivider}></div>
 			<!-- APP INTELLIGENCE group -->
 			<p class={sectionLabel}>App Intelligence</p>
-			<a
-				href="/ad-creatives"
-				class={isHighlighted('/ad-creatives') ? topBarHighlightedFont : topBarFont}>Ad Creatives</a
+			<a href="/sdks" class={isHighlighted('/sdks') ? topBarHighlightedFont : topBarFont}
+				>Free SDK Scans</a
 			>
 			<a
 				href="/top-mobile-advertisers"
 				class={isHighlighted('/top-mobile-advertisers') ? topBarHighlightedFont : topBarFont}
 				>Top Advertisers</a
 			>
-			<div class={myDivider}></div>
+			<a
+				href="/ad-creatives"
+				class={isHighlighted('/ad-creatives') ? topBarHighlightedFont : topBarFont}>Ad Creatives</a
+			>
+			<a
+				href="/ad-explorer"
+				class={isHighlighted('/ad-explorer') ? topBarHighlightedFont : topBarFont}
+				><span class="inline-flex items-center gap-1"
+					>Ad Explorer<Crown class="h-3.5 w-3.5 text-primary-900-100" aria-hidden="true" /></span
+				></a
+			>
 			<a
 				href="/app-explorer"
-				class={isHighlighted('/app-explorer') ? topBarHighlightedFont : topBarFont}>App Explorer</a
+				class={isHighlighted('/app-explorer') ? topBarHighlightedFont : topBarFont}
+				><span class="inline-flex items-center gap-1"
+					>App Explorer<Crown class="h-3.5 w-3.5 text-primary-900-100" aria-hidden="true" /></span
+				></a
 			>
-			<div class={myDivider}></div>
-			<a href="/sdks" class={isHighlighted('/sdks') ? topBarHighlightedFont : topBarFont}
-				>Free SDK Scans</a
-			>
-			<div class={myDivider}></div>
 			<!-- RANKINGS group -->
 			<p class={sectionLabel}>Rankings</p>
 			<a
@@ -223,6 +231,7 @@
 			<button
 				class="flex items-center gap-0.5 {isHighlighted(
 					'/ad-creatives',
+					'/ad-explorer',
 					'/top-mobile-advertisers',
 					'/app-explorer',
 					'/sdks'
@@ -234,24 +243,39 @@
 			</button>
 			<div class="absolute left-0 top-full pt-1 hidden group-hover:block z-50 min-w-max">
 				<div class="card bg-surface-50-950 shadow-xl rounded-md py-1">
+					<a href="/sdks" class={isHighlighted('/sdks') ? dropdownHighlightedItem : dropdownItem}
+						>Free SDK Scans</a
+					>
+					<a
+						href="/top-mobile-advertisers"
+						class={isHighlighted('/top-mobile-advertisers')
+							? dropdownHighlightedItem
+							: dropdownItem}>Top Advertisers</a
+					>
 					<a
 						href="/ad-creatives"
 						class={isHighlighted('/ad-creatives') ? dropdownHighlightedItem : dropdownItem}
 						>Ad Creatives</a
 					>
 					<a
-						href="/top-mobile-advertisers"
-						class={isHighlighted('/top-mobile-advertisers')
-							? dropdownHighlightedItem
-							: dropdownItem}>Top Mobile Advertisers</a
+						href="/ad-explorer"
+						class={isHighlighted('/ad-explorer') ? dropdownHighlightedItem : dropdownItem}
+						><span class="inline-flex items-center gap-1"
+							>Ad Explorer<Crown
+								class="h-3.5 w-3.5 text-primary-900-100"
+								aria-hidden="true"
+							/></span
+						></a
 					>
 					<a
 						href="/app-explorer"
 						class={isHighlighted('/app-explorer') ? dropdownHighlightedItem : dropdownItem}
-						>App Explorer</a
-					>
-					<a href="/sdks" class={isHighlighted('/sdks') ? dropdownHighlightedItem : dropdownItem}
-						>Free SDK Scans</a
+						><span class="inline-flex items-center gap-1"
+							>App Explorer<Crown
+								class="h-3.5 w-3.5 text-primary-900-100"
+								aria-hidden="true"
+							/></span
+						></a
 					>
 				</div>
 			</div>

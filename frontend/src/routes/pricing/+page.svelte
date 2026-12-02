@@ -90,6 +90,7 @@
 				'CSV exports of SDK & API app lists',
 				'Latest apps added & lost reports',
 				'Full access to App Explorer',
+				'Full access to Ad Explorer',
 				'Full Monthly Advertiser reports'
 			]
 		},
@@ -157,7 +158,16 @@
 			name: 'App Explorer dash + SDK filters',
 			free: false,
 			sdk: true,
-			b2b: true
+			b2b: true,
+			link: '/app-explorer'
+		},
+		{
+			category: 'Premium Tools',
+			name: 'Ad Explorer',
+			free: false,
+			sdk: true,
+			b2b: true,
+			link: '/ad-explorer'
 		},
 		{
 			category: 'Data Export',
