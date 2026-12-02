@@ -930,7 +930,7 @@
 							<Portal>
 								<Combobox.Positioner>
 									<Combobox.Content
-										class="bg-surface-100-900 border border-surface-300-700 rounded-lg shadow-lg p-1 w-[min(22rem,calc(100vw-2rem))] max-h-48 lg:max-h-92 overflow-y-auto"
+										class="bg-surface-50-950 border border-surface-300-700 rounded-lg shadow-lg p-1 w-[min(22rem,calc(100vw-2rem))] max-h-48 lg:max-h-92 overflow-y-auto"
 									>
 										{#if isLoadingIncludeOptions && includeItems.length === 0}
 											<p class="px-3 py-2 text-sm opacity-70">Loading companies...</p>
@@ -958,7 +958,7 @@
 							<div class="flex flex-wrap gap-1 mt-2">
 								{#each includeCompanyIds as companyId}
 									<span
-										class="badge preset-filled-primary-500 text-xs flex items-center gap-1 px-2 py-1"
+										class="badge preset-outlined-primary-200-800 text-xs flex items-center gap-1 px-2 py-1"
 									>
 										{getCompanyName(companyId)}
 										<button
@@ -995,7 +995,7 @@
 							<Portal>
 								<Combobox.Positioner>
 									<Combobox.Content
-										class="bg-surface-100-900 border border-surface-300-700 rounded-lg shadow-lg p-1 w-[min(22rem,calc(100vw-2rem))] max-h-48 overflow-y-auto"
+										class="bg-surface-50-950 border border-surface-300-700 rounded-lg shadow-lg p-1 w-[min(22rem,calc(100vw-2rem))] max-h-48 overflow-y-auto"
 									>
 										{#if isLoadingExcludeOptions && excludeItems.length === 0}
 											<p class="px-3 py-2 text-sm opacity-70">Loading companies...</p>
@@ -1022,7 +1022,7 @@
 							<div class="flex flex-wrap gap-1 mt-2">
 								{#each excludeCompanyIds as companyId}
 									<span
-										class="badge preset-filled-error-900-100 text-xs flex items-center gap-1 px-2 py-1"
+										class="badge preset-outlined-primary-200-800 text-xs flex items-center gap-1 px-2 py-1"
 									>
 										{getCompanyName(companyId)}
 										<button
