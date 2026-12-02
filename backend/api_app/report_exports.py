@@ -256,6 +256,7 @@ def create_crossfilter_export_csv(state: State, payload: dict) -> tuple[bytes, i
         tv_supported_only=bool(payload.get("tv_supported_only", False)),
         ranking_countries=payload.get("ranking_countries"),
         ranking_country=payload.get("ranking_country"),
+        developer_countries=payload.get("developer_countries"),
         mydate=payload.get("mydate", "2024-01-01"),
         category=payload.get("category"),
         store=payload.get("store"),

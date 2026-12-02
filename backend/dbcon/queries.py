@@ -1396,6 +1396,7 @@ def query_apps_crossfilter(
     tv_supported_only: bool = False,
     ranking_countries: list[str] | None = None,
     ranking_country: str | None = None,
+    developer_countries: list[str] | None = None,
     mydate: str = "2024-01-01",
     category: str | None = None,
     store: int | None = None,
@@ -1414,6 +1415,7 @@ def query_apps_crossfilter(
     ranking_countries = ranking_countries or (
         [ranking_country] if ranking_country else []
     )
+    developer_countries = developer_countries or []
 
     if category == "games":
         category = "game%"
@@ -1430,6 +1432,7 @@ def query_apps_crossfilter(
         "include_removed_apps": bool(include_removed_apps),
         "tv_supported_only": bool(tv_supported_only),
         "ranking_countries": ranking_countries,
+        "developer_countries": developer_countries,
         "mydate": parsed_date,
         "category": category,
         "store": store,

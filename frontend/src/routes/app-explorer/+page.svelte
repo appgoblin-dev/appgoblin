@@ -112,6 +112,32 @@
 			? allRankingCountryItems.filter((item) => item.label.toLowerCase().includes(search))
 			: allRankingCountryItems;
 	};
+	let developerCountryFilter = $state<string[]>([]);
+	const allDeveloperCountryItems = $derived<CountryOption[]>(
+		rankingCountries.map((country) => ({
+			label: `${country.code} - ${country.name}`,
+			value: country.code,
+			code: country.code,
+			name: country.name
+		}))
+	);
+	let developerCountryItems = $state<CountryOption[]>([]);
+	const developerCountryCollection = $derived(
+		useListCollection({
+			items: developerCountryItems,
+			itemToString: (item) => item.label,
+			itemToValue: (item) => item.value
+		})
+	);
+	const onDeveloperCountryOpenChange = () => {
+		developerCountryItems = allDeveloperCountryItems;
+	};
+	const onDeveloperCountryInputValueChange: ComboboxRootProps['onInputValueChange'] = (event) => {
+		const search = (event.inputValue ?? '').trim().toLowerCase();
+		developerCountryItems = search
+			? allDeveloperCountryItems.filter((item) => item.label.toLowerCase().includes(search))
+			: allDeveloperCountryItems;
+	};
 
 	// Metric Filters
 	let minInstalls = $state<number | null>(null);
@@ -163,6 +189,12 @@
 			formData.set('ranking_countries', JSON.stringify(rankingFilter));
 		} else {
 			formData.delete('ranking_countries');
+		}
+
+		if (developerCountryFilter.length > 0) {
+			formData.set('developer_countries', JSON.stringify(developerCountryFilter));
+		} else {
+			formData.delete('developer_countries');
 		}
 
 		if (selectedCategory) {
@@ -438,6 +470,7 @@
 		selectedCategory = '';
 		selectedStore = '';
 		rankingFilter = [];
+		developerCountryFilter = [];
 		minInstalls = null;
 		maxInstalls = null;
 		minRatings = null;
@@ -770,6 +803,85 @@
 											aria-label={`Remove ${country?.name ?? countryCode} ranking filter`}
 											onclick={() =>
 												(rankingFilter = rankingFilter.filter((code) => code !== countryCode))}
+											class="ml-1"
+										>
+											<X size={12} />
+										</button>
+									</span>
+								{/each}
+							</div>
+						{/if}
+					</div>
+				</div>
+
+				<div class="space-y-4 p-3 rounded-lg border border-surface-300-700">
+					<h3 class="font-semibold text-sm uppercase tracking-wide">Developer Address Country</h3>
+					<div class="space-y-2">
+						<label class="label font-medium text-sm" for="developer-country-filter">
+							App Store Developer Country
+						</label>
+						<p class="text-xs">
+							Filters by the country of the developer address listed in the app store. Not all apps
+							have a developer address; apps without one are excluded when a country is selected.
+						</p>
+						<Combobox
+							placeholder="Search countries"
+							collection={developerCountryCollection}
+							onOpenChange={onDeveloperCountryOpenChange}
+							onInputValueChange={onDeveloperCountryInputValueChange}
+							value={developerCountryFilter}
+							onValueChange={(event) => (developerCountryFilter = event.value as string[])}
+							class="w-full"
+							multiple
+						>
+							<Combobox.Control>
+								<Combobox.Input id="developer-country-filter" />
+								<Combobox.Trigger />
+							</Combobox.Control>
+							<Portal>
+								<Combobox.Positioner>
+									<Combobox.Content
+										class="bg-surface-50-950 border border-surface-300-700 shadow-lg p-1 w-[min(22rem,calc(100vw-2rem))] max-h-64 overflow-y-auto"
+									>
+										{#if developerCountryItems.length > 0}
+											{#each developerCountryItems as item (item.value)}
+												<Combobox.Item
+													{item}
+													class="flex justify-between items-center rounded px-3 py-2 text-sm hover:bg-surface-200-800"
+												>
+													<div class="min-w-0">
+														<Combobox.ItemText>
+															{countryCodeToEmoji(item.code)}
+															{item.label}
+														</Combobox.ItemText>
+													</div>
+													<Combobox.ItemIndicator />
+												</Combobox.Item>
+											{/each}
+										{:else}
+											<p class="px-3 py-2 text-sm opacity-70">No matching countries</p>
+										{/if}
+									</Combobox.Content>
+								</Combobox.Positioner>
+							</Portal>
+						</Combobox>
+						{#if developerCountryFilter.length > 0}
+							<div class="flex flex-wrap gap-1 mt-2">
+								{#each developerCountryFilter as countryCode (countryCode)}
+									{@const country = rankingCountries.find((item) => item.code === countryCode)}
+									<span
+										class="badge preset-outlined-primary-200-800 text-xs flex items-center gap-1 px-2 py-1"
+									>
+										{countryCodeToEmoji(countryCode)}
+										{countryCode}
+										{country ? `- ${country.name}` : ''}
+										<button
+											type="button"
+											aria-label={`Remove ${country?.name ?? countryCode} developer country filter`}
+											onclick={() =>
+												(developerCountryFilter = developerCountryFilter.filter(
+													(code) => code !== countryCode
+												))}
 											class="ml-1"
 										>
 											<X size={12} />

@@ -78,6 +78,7 @@ def has_crossfilter_export_filters(payload: dict) -> bool:
         "include_company_ids",
         "exclude_company_ids",
         "ranking_countries",
+        "developer_countries",
     )
     boolean_fields = (
         "require_sdk_api",
@@ -115,6 +116,18 @@ def has_crossfilter_export_filters(payload: dict) -> bool:
         return True
 
     return False
+
+
+def _normalize_country_codes(value: object) -> list[str]:
+    if isinstance(value, str):
+        value = [value]
+    if not isinstance(value, list):
+        return []
+    return [
+        country.strip()
+        for country in value
+        if isinstance(country, str) and country.strip()
+    ]
 
 
 def api_call_dfs(state: State, store_id: str) -> pd.DataFrame:
@@ -1331,10 +1344,9 @@ class AppController(Controller):
         tv_supported_only = bool(data.get("tv_supported_only", False))
         ranking_countries = data.get("ranking_countries")
         if ranking_countries is None:
-            ranking_country = data.get("ranking_country")
-            ranking_countries = [] if ranking_country is None else [ranking_country]
-        elif isinstance(ranking_countries, str):
-            ranking_countries = [ranking_countries]
+            ranking_countries = data.get("ranking_country")
+        ranking_countries = _normalize_country_codes(ranking_countries)
+        developer_countries = _normalize_country_codes(data.get("developer_countries"))
         mydate = data.get("mydate", "2024-01-01")
         category = data.get("category")
         store = data.get("store")
@@ -1354,16 +1366,6 @@ class AppController(Controller):
         # Filter out empty strings
         include_company_ids = [int(value) for value in include_company_ids if value]
         exclude_company_ids = [int(value) for value in exclude_company_ids if value]
-        ranking_countries = (
-            [
-                country.strip()
-                for country in ranking_countries
-                if isinstance(country, str) and country.strip()
-            ]
-            if isinstance(ranking_countries, list)
-            else []
-        )
-
         logger.info(
             f"Crossfilter query: include={len(include_company_ids)} companies, "
             f"exclude={len(exclude_company_ids)} companies, sdk_api={require_sdk_api}, "
@@ -1371,6 +1373,7 @@ class AppController(Controller):
             f"include_removed_apps={include_removed_apps}, "
             f"tv_supported_only={tv_supported_only}, "
             f"ranking_countries={ranking_countries}, date={mydate}, "
+            f"developer_countries={developer_countries}, "
             f"category={category}, store={store}"
         )
 
@@ -1385,6 +1388,7 @@ class AppController(Controller):
                 include_removed_apps=include_removed_apps,
                 tv_supported_only=tv_supported_only,
                 ranking_countries=ranking_countries,
+                developer_countries=developer_countries,
                 mydate=mydate,
                 category=category,
                 store=store,

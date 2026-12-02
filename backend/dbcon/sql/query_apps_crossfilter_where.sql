@@ -24,6 +24,16 @@ WHERE
         )
     )
     AND (
+        cardinality(cast(:developer_countries AS text [])) = 0
+        OR EXISTS (
+            SELECT 1
+            FROM countries AS c
+            WHERE
+                c.id = sao.country_id
+                AND c.alpha2 = ANY(cast(:developer_countries AS text []))
+        )
+    )
+    AND (
         cast(:min_installs AS bigint) IS NULL
         OR :min_installs = 0
         OR sao.installs >= :min_installs

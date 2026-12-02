@@ -15,6 +15,7 @@ interface CrossfilterPayload {
 	include_removed_apps: boolean;
 	tv_supported_only: boolean;
 	ranking_countries: string[];
+	developer_countries: string[];
 	mydate: string | null;
 	category: string | null;
 	store: number | null;
@@ -76,6 +77,7 @@ function buildCrossfilterPayload(data: FormData, hasB2BSdkAccess: boolean): Cros
 		include_removed_apps: data.get('include_removed_apps') === 'true',
 		tv_supported_only: data.get('tv_supported_only') === 'true',
 		ranking_countries: parseJsonStringArrayField(data.get('ranking_countries')),
+		developer_countries: parseJsonStringArrayField(data.get('developer_countries')),
 		mydate: data.get('mydate')?.toString() || null,
 		category: data.get('category')?.toString() || null,
 		store: parseOptionalNumberField(data.get('store')),
@@ -97,6 +99,7 @@ function hasExportFilters(payload: CrossfilterPayload): boolean {
 		payload.require_ads ||
 		payload.tv_supported_only ||
 		payload.ranking_countries.length > 0 ||
+		payload.developer_countries.length > 0 ||
 		payload.category != null ||
 		payload.store != null ||
 		payload.min_installs != null ||
