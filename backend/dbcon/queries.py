@@ -1394,6 +1394,7 @@ def query_apps_crossfilter(
     require_ads: bool = False,
     include_removed_apps: bool = False,
     tv_supported_only: bool = False,
+    ranking_countries: list[str] | None = None,
     ranking_country: str | None = None,
     mydate: str = "2024-01-01",
     category: str | None = None,
@@ -1410,6 +1411,9 @@ def query_apps_crossfilter(
     """Query apps for analytics dashboard."""
     include_company_ids = include_company_ids or []
     exclude_company_ids = exclude_company_ids or []
+    ranking_countries = ranking_countries or (
+        [ranking_country] if ranking_country else []
+    )
 
     if category == "games":
         category = "game%"
@@ -1425,7 +1429,7 @@ def query_apps_crossfilter(
         "require_ads": bool(require_ads),
         "include_removed_apps": bool(include_removed_apps),
         "tv_supported_only": bool(tv_supported_only),
-        "ranking_country": ranking_country,
+        "ranking_countries": ranking_countries,
         "mydate": parsed_date,
         "category": category,
         "store": store,

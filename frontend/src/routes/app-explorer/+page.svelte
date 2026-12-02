@@ -27,6 +27,13 @@
 		value: string;
 	}
 
+	interface CountryOption {
+		label: string;
+		value: string;
+		code: string;
+		name: string;
+	}
+
 	interface CompanyDirectoryEntry {
 		company_id: number;
 		name: string;
@@ -52,14 +59,14 @@
 			if (Array.isArray(countriesData)) {
 				return countriesData
 					.filter((country) => country?.code && country?.name)
-					.map((country) => ({ code: country.code, name: country.name }));
+					.map((country) => ({ code: country.code, name: country.name }))
+					.sort((a, b) => a.code.localeCompare(b.code));
 			}
 
 			if (typeof countriesData === 'object') {
-				return Object.entries(countriesData as Countries).map(([code, value]) => ({
-					code,
-					name: value.langen
-				}));
+				return Object.entries(countriesData as Countries)
+					.map(([code, value]) => ({ code, name: value.langen }))
+					.sort((a, b) => a.code.localeCompare(b.code));
 			}
 
 			return [];
@@ -78,7 +85,33 @@
 
 	let selectedCategory = $state<string>('');
 	let selectedStore = $state<number | ''>('');
-	let rankingFilter = $state<string>('');
+	let rankingFilter = $state<string[]>([]);
+	const allRankingCountryItems = $derived<CountryOption[]>([
+		{ label: 'Overall (ranked in at least one country)', value: 'overall', code: '', name: '' },
+		...rankingCountries.map((country) => ({
+			label: `${country.code} - ${country.name}`,
+			value: country.code,
+			code: country.code,
+			name: country.name
+		}))
+	]);
+	let rankingCountryItems = $state<CountryOption[]>([]);
+	const rankingCountryCollection = $derived(
+		useListCollection({
+			items: rankingCountryItems,
+			itemToString: (item) => item.label,
+			itemToValue: (item) => item.value
+		})
+	);
+	const onRankingOpenChange = () => {
+		rankingCountryItems = allRankingCountryItems;
+	};
+	const onRankingInputValueChange: ComboboxRootProps['onInputValueChange'] = (event) => {
+		const search = (event.inputValue ?? '').trim().toLowerCase();
+		rankingCountryItems = search
+			? allRankingCountryItems.filter((item) => item.label.toLowerCase().includes(search))
+			: allRankingCountryItems;
+	};
 
 	// Metric Filters
 	let minInstalls = $state<number | null>(null);
@@ -126,10 +159,10 @@
 		formData.set('tv_supported_only', tvSupportedOnly.toString());
 		formData.set('mydate', myDate);
 
-		if (rankingFilter) {
-			formData.set('ranking_country', rankingFilter);
+		if (rankingFilter.length > 0) {
+			formData.set('ranking_countries', JSON.stringify(rankingFilter));
 		} else {
-			formData.delete('ranking_country');
+			formData.delete('ranking_countries');
 		}
 
 		if (selectedCategory) {
@@ -404,7 +437,7 @@
 		tvSupportedOnly = false;
 		selectedCategory = '';
 		selectedStore = '';
-		rankingFilter = '';
+		rankingFilter = [];
 		minInstalls = null;
 		maxInstalls = null;
 		minRatings = null;
@@ -670,21 +703,81 @@
 				<div class="space-y-4 p-3 rounded-lg border border-surface-300-700">
 					<h3 class="font-semibold text-sm uppercase tracking-wide">App Store Ranks</h3>
 					<div class="space-y-2">
-						<label class="label font-medium text-sm" for="ranking-filter">Ranking Filter</label>
+						<label class="label font-medium text-sm" for="ranking-filter">Ranking Countries</label>
 						<p class="text-xs">
-							Leave unset for all apps, choose overall for any ranking country, or choose one
-							specific country.
+							Leave unset for all apps, or select one or more ranking countries. Overall includes
+							apps ranked in at least one country.
 						</p>
-						<select class="select text-sm" id="ranking-filter" bind:value={rankingFilter}>
-							<option value="">All apps (no ranking filter)</option>
-							<option value="overall">Overall (ranked in at least one country)</option>
-							{#each rankingCountries as country}
-								<option value={country.code}>
-									{countryCodeToEmoji(country.code)}
-									{country.name}
-								</option>
-							{/each}
-						</select>
+						<Combobox
+							placeholder="Search countries"
+							collection={rankingCountryCollection}
+							onOpenChange={onRankingOpenChange}
+							onInputValueChange={onRankingInputValueChange}
+							value={rankingFilter}
+							onValueChange={(event) => (rankingFilter = event.value as string[])}
+							class="w-full"
+							multiple
+						>
+							<Combobox.Control>
+								<Combobox.Input id="ranking-filter" />
+								<Combobox.Trigger />
+							</Combobox.Control>
+							<Portal>
+								<Combobox.Positioner>
+									<Combobox.Content
+										class="bg-surface-50-950 border border-surface-300-700 shadow-lg p-1 w-[min(22rem,calc(100vw-2rem))] max-h-64 overflow-y-auto"
+									>
+										{#if rankingCountryItems.length > 0}
+											{#each rankingCountryItems as item (item.value)}
+												<Combobox.Item
+													{item}
+													class="flex justify-between items-center rounded px-3 py-2 text-sm hover:bg-surface-200-800"
+												>
+													<div class="min-w-0">
+														<Combobox.ItemText>
+															{#if item.code}
+																{countryCodeToEmoji(item.code)}
+															{/if}
+															{item.label}
+														</Combobox.ItemText>
+													</div>
+													<Combobox.ItemIndicator />
+												</Combobox.Item>
+											{/each}
+										{:else}
+											<p class="px-3 py-2 text-sm opacity-70">No matching countries</p>
+										{/if}
+									</Combobox.Content>
+								</Combobox.Positioner>
+							</Portal>
+						</Combobox>
+						{#if rankingFilter.length > 0}
+							<div class="flex flex-wrap gap-1 mt-2">
+								{#each rankingFilter as countryCode (countryCode)}
+									{@const country = rankingCountries.find((item) => item.code === countryCode)}
+									<span
+										class="badge preset-outlined-primary-200-800 text-xs flex items-center gap-1 px-2 py-1"
+									>
+										{#if countryCode !== 'overall'}
+											{countryCodeToEmoji(countryCode)}
+											{countryCode}
+											{country ? `- ${country.name}` : ''}
+										{:else}
+											Overall
+										{/if}
+										<button
+											type="button"
+											aria-label={`Remove ${country?.name ?? countryCode} ranking filter`}
+											onclick={() =>
+												(rankingFilter = rankingFilter.filter((code) => code !== countryCode))}
+											class="ml-1"
+										>
+											<X size={12} />
+										</button>
+									</span>
+								{/each}
+							</div>
+						{/if}
 					</div>
 				</div>
 

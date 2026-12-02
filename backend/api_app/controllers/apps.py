@@ -74,7 +74,11 @@ MIN_SCANS_FOR_DIFF = 2
 
 def has_crossfilter_export_filters(payload: dict) -> bool:
     """Return True when at least one meaningful export filter is set."""
-    array_fields = ("include_company_ids", "exclude_company_ids")
+    array_fields = (
+        "include_company_ids",
+        "exclude_company_ids",
+        "ranking_countries",
+    )
     boolean_fields = (
         "require_sdk_api",
         "require_iap",
@@ -1325,7 +1329,12 @@ class AppController(Controller):
         require_ads = bool(data.get("require_ads", False))
         include_removed_apps = bool(data.get("include_removed_apps", False))
         tv_supported_only = bool(data.get("tv_supported_only", False))
-        ranking_country = data.get("ranking_country")
+        ranking_countries = data.get("ranking_countries")
+        if ranking_countries is None:
+            ranking_country = data.get("ranking_country")
+            ranking_countries = [] if ranking_country is None else [ranking_country]
+        elif isinstance(ranking_countries, str):
+            ranking_countries = [ranking_countries]
         mydate = data.get("mydate", "2024-01-01")
         category = data.get("category")
         store = data.get("store")
@@ -1345,8 +1354,15 @@ class AppController(Controller):
         # Filter out empty strings
         include_company_ids = [int(value) for value in include_company_ids if value]
         exclude_company_ids = [int(value) for value in exclude_company_ids if value]
-        if ranking_country is not None:
-            ranking_country = str(ranking_country).strip() or None
+        ranking_countries = (
+            [
+                country.strip()
+                for country in ranking_countries
+                if isinstance(country, str) and country.strip()
+            ]
+            if isinstance(ranking_countries, list)
+            else []
+        )
 
         logger.info(
             f"Crossfilter query: include={len(include_company_ids)} companies, "
@@ -1354,7 +1370,7 @@ class AppController(Controller):
             f"iap={require_iap}, ads={require_ads}, "
             f"include_removed_apps={include_removed_apps}, "
             f"tv_supported_only={tv_supported_only}, "
-            f"ranking_country={ranking_country}, date={mydate}, "
+            f"ranking_countries={ranking_countries}, date={mydate}, "
             f"category={category}, store={store}"
         )
 
@@ -1368,7 +1384,7 @@ class AppController(Controller):
                 require_ads=require_ads,
                 include_removed_apps=include_removed_apps,
                 tv_supported_only=tv_supported_only,
-                ranking_country=ranking_country,
+                ranking_countries=ranking_countries,
                 mydate=mydate,
                 category=category,
                 store=store,

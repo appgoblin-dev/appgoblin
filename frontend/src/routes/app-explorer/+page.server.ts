@@ -14,7 +14,7 @@ interface CrossfilterPayload {
 	require_ads: boolean;
 	include_removed_apps: boolean;
 	tv_supported_only: boolean;
-	ranking_country: string | null;
+	ranking_countries: string[];
 	mydate: string | null;
 	category: string | null;
 	store: number | null;
@@ -35,6 +35,19 @@ function parseJsonArrayField(value: FormDataEntryValue | null): number[] {
 			? parsed.filter(
 					(entry): entry is number => typeof entry === 'number' && Number.isInteger(entry)
 				)
+			: [];
+	} catch {
+		return [];
+	}
+}
+
+function parseJsonStringArrayField(value: FormDataEntryValue | null): string[] {
+	if (value == null) return [];
+
+	try {
+		const parsed = JSON.parse(value.toString());
+		return Array.isArray(parsed)
+			? parsed.filter((entry): entry is string => typeof entry === 'string' && entry !== '')
 			: [];
 	} catch {
 		return [];
@@ -62,7 +75,7 @@ function buildCrossfilterPayload(data: FormData, hasB2BSdkAccess: boolean): Cros
 		require_ads: data.get('require_ads') === 'true',
 		include_removed_apps: data.get('include_removed_apps') === 'true',
 		tv_supported_only: data.get('tv_supported_only') === 'true',
-		ranking_country: data.get('ranking_country')?.toString() || null,
+		ranking_countries: parseJsonStringArrayField(data.get('ranking_countries')),
 		mydate: data.get('mydate')?.toString() || null,
 		category: data.get('category')?.toString() || null,
 		store: parseOptionalNumberField(data.get('store')),
@@ -83,7 +96,7 @@ function hasExportFilters(payload: CrossfilterPayload): boolean {
 		payload.require_iap ||
 		payload.require_ads ||
 		payload.tv_supported_only ||
-		payload.ranking_country != null ||
+		payload.ranking_countries.length > 0 ||
 		payload.category != null ||
 		payload.store != null ||
 		payload.min_installs != null ||
