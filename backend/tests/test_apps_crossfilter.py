@@ -30,7 +30,7 @@ def test_query_apps_crossfilter_defaults_and_optional_flags(monkeypatch):
     assert "sao.tv_supported = TRUE" in query_call["query"].text
 
 
-def test_query_apps_crossfilter_defaults_to_live_apps_without_tv_filter(monkeypatch):
+def test_query_apps_crossfilter_accepts_ranking_and_developer_countries(monkeypatch):
     query_call = {}
 
     def fake_read_sql(query, connection, params):
@@ -44,10 +44,23 @@ def test_query_apps_crossfilter_defaults_to_live_apps_without_tv_filter(monkeypa
         MagicMock(),
         include_company_ids=[],
         exclude_company_ids=[],
+        ranking_countries=["US", "CA"],
+        developer_countries=["GB"],
     )
 
     assert query_call["params"]["include_removed_apps"] is False
     assert query_call["params"]["tv_supported_only"] is False
+    assert query_call["params"]["ranking_countries"] == ["US", "CA"]
+    assert query_call["params"]["developer_countries"] == ["GB"]
+    assert (
+        "sar.country = ANY(cast(:ranking_countries AS text []))"
+        in query_call["query"].text
+    )
+    assert "c.id = sao.country_id" in query_call["query"].text
+    assert (
+        "c.alpha2 = ANY(cast(:developer_countries AS text []))"
+        in query_call["query"].text
+    )
     for column in (
         "tv_supported",
         "is_removed",

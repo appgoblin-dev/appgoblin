@@ -90,6 +90,7 @@
 				'CSV exports of SDK & API app lists',
 				'Latest apps added & lost reports',
 				'Full access to App Explorer',
+				'Full access to Ad Explorer',
 				'Full Monthly Advertiser reports'
 			]
 		},
@@ -157,7 +158,16 @@
 			name: 'App Explorer dash + SDK filters',
 			free: false,
 			sdk: true,
-			b2b: true
+			b2b: true,
+			link: '/app-explorer'
+		},
+		{
+			category: 'Premium Tools',
+			name: 'Ad Explorer',
+			free: false,
+			sdk: true,
+			b2b: true,
+			link: '/ad-explorer'
 		},
 		{
 			category: 'Data Export',
@@ -616,10 +626,5 @@
 				</p>
 			</div>
 		</div>
-
-		<p class="mt-8 text-sm opacity-80">
-			Data also available via the <a href="http://localhost:5173/api-docs">AppGoblin MCP and API</a>
-			(<code>{'/api/v1/companies/{company_domain}'}</code>).
-		</p>
 	</div>
 </div>

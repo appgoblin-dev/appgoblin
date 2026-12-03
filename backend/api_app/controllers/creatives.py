@@ -4,14 +4,23 @@
 """
 
 import time
+from datetime import date
 from typing import Self
 
 import pandas as pd
-from litestar import Controller, get
+from litestar import Controller, Response, get, post
+from litestar.background_tasks import BackgroundTask
 from litestar.datastructures import State
+from litestar.exceptions import HTTPException
 
+from api_app.report_exports import (
+    create_report_id,
+    run_ad_explorer_export_job,
+    validate_export_dependencies,
+)
 from config import get_logger
 from dbcon.queries import (
+    get_ad_explorer_creatives,
     get_advertiser_creatives,
     get_company_creatives,
     get_creative_clusters,
@@ -23,6 +32,36 @@ from dbcon.static import (
 )
 
 logger = get_logger(__name__)
+
+
+def _optional_text_filter(data: dict, key: str) -> str | None:
+    value = data.get(key)
+    if not isinstance(value, str):
+        return None
+    return value.strip() or None
+
+
+def _ad_explorer_filter_payload(data: dict) -> dict:
+    last_seen_after = _optional_text_filter(data, "last_seen_after")
+    if last_seen_after is not None:
+        try:
+            date.fromisoformat(last_seen_after)
+        except ValueError as exc:
+            raise HTTPException(
+                status_code=400,
+                detail="last_seen_after must be an ISO date",
+            ) from exc
+
+    return {
+        "publisher_country": _optional_text_filter(data, "publisher_country"),
+        "publisher_category": _optional_text_filter(data, "publisher_category"),
+        "advertiser_country": _optional_text_filter(data, "advertiser_country"),
+        "advertiser_category": _optional_text_filter(data, "advertiser_category"),
+        "last_seen_after": last_seen_after,
+        "mmp_company": _optional_text_filter(data, "mmp_company"),
+        "host_company": _optional_text_filter(data, "host_company"),
+        "ad_company": _optional_text_filter(data, "ad_company"),
+    }
 
 
 def append_ad_networks_dict_to_df(
@@ -55,6 +94,61 @@ class CreativesController(Controller):
     """Controller holding all API endpoints for creatives."""
 
     path = "/api/creatives"
+
+    @post(path="/explore")
+    async def ad_explorer(self: Self, state: State, data: dict) -> dict:
+        """Return recent ad creative records matching explorer filters."""
+        filters = _ad_explorer_filter_payload(data)
+        start = time.perf_counter() * 1000
+        df = get_ad_explorer_creatives(state=state, **filters)
+        if not df.empty:
+            df["run_at"] = df["run_at"].dt.strftime("%Y-%m-%d")
+
+        duration = round((time.perf_counter() * 1000 - start), 2)
+        logger.info(f"{self.path}/explore took {duration}ms")
+        return {"creatives": df.to_dict(orient="records")}
+
+    @post(path="/explore/export")
+    async def export_ad_explorer(self: Self, state: State, data: dict) -> Response:
+        """Queue a filtered Ad Explorer CSV export and email its download link."""
+        filters = _ad_explorer_filter_payload(data)
+        if not any(filters.values()):
+            return Response(
+                {"success": False, "error": "At least one filter is required"},
+                status_code=400,
+            )
+
+        validate_export_dependencies()
+        recipient_email = str(data.get("recipient_email", "")).strip()
+        user_id = data.get("user_id")
+        if not recipient_email:
+            return Response(
+                {"success": False, "error": "recipient_email is required"},
+                status_code=400,
+            )
+        if not isinstance(user_id, int) or user_id <= 0:
+            return Response(
+                {"success": False, "error": "user_id is required"},
+                status_code=400,
+            )
+
+        report_id = create_report_id()
+        payload = {**filters, "recipient_email": recipient_email, "user_id": user_id}
+        return Response(
+            {
+                "success": True,
+                "report_id": report_id,
+                "message": "Export queued. A download link will be sent by email.",
+            },
+            background=BackgroundTask(
+                run_ad_explorer_export_job,
+                state=state,
+                payload=payload,
+                recipient_email=recipient_email,
+                report_id=report_id,
+                user_id=user_id,
+            ),
+        )
 
     @get(path="/", cache=86400)
     async def advertiser_creative_rankings(self: Self, state: State) -> dict:

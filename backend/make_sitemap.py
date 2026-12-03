@@ -44,6 +44,7 @@ STATIC_URLS = [
     "https://appgoblin.info/contact",
     "https://appgoblin.info/keywords",
     "https://appgoblin.info/app-explorer",
+    "https://appgoblin.info/ad-explorer",
     "https://appgoblin.info/reports/ad-user-acquisition-2025-august",
     "https://appgoblin.info/reports/ad-user-acquisition-2025-october",
     "https://appgoblin.info/reports/ad-user-acquisition-2025-september",

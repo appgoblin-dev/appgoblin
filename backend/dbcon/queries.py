@@ -81,6 +81,46 @@ def get_advertiser_creatives(
     return df
 
 
+def get_ad_explorer_creatives(
+    state: State,
+    publisher_country: str | None = None,
+    publisher_category: str | None = None,
+    advertiser_country: str | None = None,
+    advertiser_category: str | None = None,
+    last_seen_after: str | None = None,
+    mmp_company: str | None = None,
+    host_company: str | None = None,
+    ad_company: str | None = None,
+    limit: int = 100,
+    max_limit: int = 100,
+) -> pd.DataFrame:
+    """Search the advertiser creatives materialized view."""
+    if publisher_category == "games":
+        publisher_category = "game%"
+    if advertiser_category == "games":
+        advertiser_category = "game%"
+
+    def search_pattern(value: str | None) -> str | None:
+        trimmed = value.strip() if value else ""
+        return f"%{trimmed}%" if trimmed else None
+
+    return pd.read_sql(
+        sql.ad_explorer_creatives,
+        con=state.dbcon.engine,
+        params={
+            "publisher_country": publisher_country or None,
+            "publisher_category": publisher_category or None,
+            "advertiser_country": advertiser_country or None,
+            "advertiser_category": advertiser_category or None,
+            "last_seen_after": last_seen_after or None,
+            "mmp_company": search_pattern(mmp_company),
+            "host_company": search_pattern(host_company),
+            "ad_company": search_pattern(ad_company),
+            "limit": min(max(limit, 1), max(max_limit, 1)),
+        },
+    )
+
+
 def get_company_creatives(
     state: State, company_domain: str, limit: int = 6
 ) -> pd.DataFrame:
@@ -1394,7 +1434,9 @@ def query_apps_crossfilter(
     require_ads: bool = False,
     include_removed_apps: bool = False,
     tv_supported_only: bool = False,
+    ranking_countries: list[str] | None = None,
     ranking_country: str | None = None,
+    developer_countries: list[str] | None = None,
     mydate: str = "2024-01-01",
     category: str | None = None,
     store: int | None = None,
@@ -1410,6 +1452,10 @@ def query_apps_crossfilter(
     """Query apps for analytics dashboard."""
     include_company_ids = include_company_ids or []
     exclude_company_ids = exclude_company_ids or []
+    ranking_countries = ranking_countries or (
+        [ranking_country] if ranking_country else []
+    )
+    developer_countries = developer_countries or []
 
     if category == "games":
         category = "game%"
@@ -1425,7 +1471,8 @@ def query_apps_crossfilter(
         "require_ads": bool(require_ads),
         "include_removed_apps": bool(include_removed_apps),
         "tv_supported_only": bool(tv_supported_only),
-        "ranking_country": ranking_country,
+        "ranking_countries": ranking_countries,
+        "developer_countries": developer_countries,
         "mydate": parsed_date,
         "category": category,
         "store": store,

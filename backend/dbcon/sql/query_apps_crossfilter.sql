@@ -53,24 +53,24 @@ WHERE
     AND (cast(:category AS text) IS NULL OR sao.category LIKE :category)
     AND (cast(:store AS int) IS NULL OR sao.store = :store)
     AND (
-        cast(:ranking_country AS text) IS NULL
-        OR (
-            :ranking_country = 'overall'
-            AND EXISTS (
-                SELECT 1
-                FROM frontend.app_ranks_latest AS sar
-                WHERE sar.store_id = sao.store_id
-            )
+        cardinality(cast(:ranking_countries AS text [])) = 0
+        OR 'overall' = ANY(cast(:ranking_countries AS text []))
+        OR EXISTS (
+            SELECT 1
+            FROM frontend.app_ranks_latest AS sar
+            WHERE
+                sar.store_id = sao.store_id
+                AND sar.country = ANY(cast(:ranking_countries AS text []))
         )
-        OR (
-            :ranking_country <> 'overall'
-            AND EXISTS (
-                SELECT 1
-                FROM frontend.app_ranks_latest AS sar
-                WHERE
-                    sar.store_id = sao.store_id
-                    AND sar.country = :ranking_country
-            )
+    )
+    AND (
+        cardinality(cast(:developer_countries AS text [])) = 0
+        OR EXISTS (
+            SELECT 1
+            FROM countries AS c
+            WHERE
+                c.id = sao.country_id
+                AND c.alpha2 = ANY(cast(:developer_countries AS text []))
         )
     )
     AND (

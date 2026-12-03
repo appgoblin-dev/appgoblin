@@ -74,7 +74,12 @@ MIN_SCANS_FOR_DIFF = 2
 
 def has_crossfilter_export_filters(payload: dict) -> bool:
     """Return True when at least one meaningful export filter is set."""
-    array_fields = ("include_company_ids", "exclude_company_ids")
+    array_fields = (
+        "include_company_ids",
+        "exclude_company_ids",
+        "ranking_countries",
+        "developer_countries",
+    )
     boolean_fields = (
         "require_sdk_api",
         "require_iap",
@@ -111,6 +116,18 @@ def has_crossfilter_export_filters(payload: dict) -> bool:
         return True
 
     return False
+
+
+def _normalize_country_codes(value: object) -> list[str]:
+    if isinstance(value, str):
+        value = [value]
+    if not isinstance(value, list):
+        return []
+    return [
+        country.strip()
+        for country in value
+        if isinstance(country, str) and country.strip()
+    ]
 
 
 def api_call_dfs(state: State, store_id: str) -> pd.DataFrame:
@@ -1325,7 +1342,11 @@ class AppController(Controller):
         require_ads = bool(data.get("require_ads", False))
         include_removed_apps = bool(data.get("include_removed_apps", False))
         tv_supported_only = bool(data.get("tv_supported_only", False))
-        ranking_country = data.get("ranking_country")
+        ranking_countries = data.get("ranking_countries")
+        if ranking_countries is None:
+            ranking_countries = data.get("ranking_country")
+        ranking_countries = _normalize_country_codes(ranking_countries)
+        developer_countries = _normalize_country_codes(data.get("developer_countries"))
         mydate = data.get("mydate", "2024-01-01")
         category = data.get("category")
         store = data.get("store")
@@ -1345,16 +1366,14 @@ class AppController(Controller):
         # Filter out empty strings
         include_company_ids = [int(value) for value in include_company_ids if value]
         exclude_company_ids = [int(value) for value in exclude_company_ids if value]
-        if ranking_country is not None:
-            ranking_country = str(ranking_country).strip() or None
-
         logger.info(
             f"Crossfilter query: include={len(include_company_ids)} companies, "
             f"exclude={len(exclude_company_ids)} companies, sdk_api={require_sdk_api}, "
             f"iap={require_iap}, ads={require_ads}, "
             f"include_removed_apps={include_removed_apps}, "
             f"tv_supported_only={tv_supported_only}, "
-            f"ranking_country={ranking_country}, date={mydate}, "
+            f"ranking_countries={ranking_countries}, date={mydate}, "
+            f"developer_countries={developer_countries}, "
             f"category={category}, store={store}"
         )
 
@@ -1368,7 +1387,8 @@ class AppController(Controller):
                 require_ads=require_ads,
                 include_removed_apps=include_removed_apps,
                 tv_supported_only=tv_supported_only,
-                ranking_country=ranking_country,
+                ranking_countries=ranking_countries,
+                developer_countries=developer_countries,
                 mydate=mydate,
                 category=category,
                 store=store,
