@@ -689,6 +689,7 @@ V1_OPERATION_DOCS = {
 
 SCALAR_OPTIONS = {
     "theme": "purple",
+    "customCss": ".light-mode { --scalar-background-1: #fff; }",
     "expandAllResponses": True,
     "hideClientButton": True,
     "hideModels": True,

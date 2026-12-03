@@ -3426,6 +3426,8 @@ class TestV1Docs:
         assert '"hideModels":true' in resp.text
         assert '"showDeveloperTools":"never"' in resp.text
         assert '"showToolbar":"localhost"' in resp.text
+        assert '"hideDarkModeToggle":false' in resp.text
+        assert "--scalar-background-1: #fff" in resp.text
         assert '"agent":{"disabled":true}' in resp.text
         assert '"mcp":' not in resp.text
         assert 'href="data:text/css,"' in resp.text

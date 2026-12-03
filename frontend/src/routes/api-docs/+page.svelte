@@ -30,8 +30,11 @@
 	<meta name="twitter:card" content="summary" />
 </svelte:head>
 <div class="space-y-4 py-4 md:py-6">
-	<div class="px-4 md:px-6">
+	<div class="flex flex-wrap items-center justify-between gap-3 px-4 md:px-6">
 		<h1 class="text-2xl font-bold md:text-3xl">API Documentation</h1>
+		<a href={docsUrl} target="_blank" rel="noreferrer" class="btn preset-tonal">
+			Open full-screen docs
+		</a>
 	</div>
 
 	<div class="grid gap-4 px-4 md:grid-cols-2 md:px-6">
@@ -77,7 +80,7 @@
 	<iframe
 		title="API Documentation"
 		src={docsUrl}
-		class="block min-h-[82vh] w-full border-0 bg-white"
+		class="block min-h-[100svh] w-full border-0 bg-white"
 		loading="eager"
 	></iframe>
 </div>
