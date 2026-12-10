@@ -441,6 +441,12 @@
 					<span>↓</span>
 				</button>
 			</div>
+			<p class="pt-1 text-sm text-surface-600-400">
+				To browse all advertisers from this month and others use the
+				<a href="/ad-explorer" class="underline hover:text-primary-600-400"
+					>AppGoblin Ad Explorer</a
+				>.
+			</p>
 		</div>
 	</div>
 
@@ -1551,6 +1557,12 @@
 			href="/"
 			class="text-purple-600 hover:underline">AppGoblin.info</a
 		>
+	</p>
+	<p class="mt-3">
+		To browse all advertisers from this month and others use the
+		<a href="/ad-explorer" class="font-semibold text-primary-600-400 hover:underline"
+			>AppGoblin Ad Explorer</a
+		>.
 	</p>
 	<p class="text-sm text-surface-500 mt-4">Report Generated: {data.summary.generatedDate}</p>
 </div>
