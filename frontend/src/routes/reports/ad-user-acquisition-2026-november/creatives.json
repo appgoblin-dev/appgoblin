@@ -1,0 +1,112 @@
+[
+  {
+    "phash": "755ea993fdc9",
+    "md5_hash": "b4c918a26fee5a41c9697f462b396d1c",
+    "file_extension": "webm",
+    "advertiser_count": 1,
+    "publisher_count": 349,
+    "first_seen": "2026-11-01T08:16:21.811",
+    "last_seen": "2026-11-30T22:46:51.978",
+    "advertiser_store_id": "com.bagelcode.slots1",
+    "advertiser_icon_128": "90b117137e7e71c4_128.png"
+  },
+  {
+    "phash": "a52bfd66b694",
+    "md5_hash": "2c06f3294c8a16bccbe0ac1ac56cd771",
+    "file_extension": "webm",
+    "advertiser_count": 1,
+    "publisher_count": 279,
+    "first_seen": "2026-11-01T18:18:57.616",
+    "last_seen": "2026-11-30T23:10:57.493",
+    "advertiser_store_id": "com.bagelcode.slots1",
+    "advertiser_icon_128": "90b117137e7e71c4_128.png"
+  },
+  {
+    "phash": "7fbac9789b9f",
+    "md5_hash": "19f0d0d62b0863225a2086527c90fe16",
+    "file_extension": "webm",
+    "advertiser_count": 1,
+    "publisher_count": 114,
+    "first_seen": "2026-11-01T10:33:27.690",
+    "last_seen": "2026-11-30T19:08:46.644",
+    "advertiser_store_id": "com.diamondlife.slots.vegas.free",
+    "advertiser_icon_128": "d1f8684b23c10f7e_128.png"
+  },
+  {
+    "phash": "e959391e1ef5",
+    "md5_hash": "d05b63b7d5c1c9ed58087c0d5c8cd4fd",
+    "file_extension": "mp4",
+    "advertiser_count": 1,
+    "publisher_count": 99,
+    "first_seen": "2026-11-03T01:48:34.369",
+    "last_seen": "2026-11-30T10:17:37.859",
+    "advertiser_store_id": "com.zhiliaoapp.musically",
+    "advertiser_icon_128": "d93b2ee16686303e_128.png"
+  },
+  {
+    "phash": "ef1bb779fa5a",
+    "md5_hash": "09df47fd87f67586ff5b686c43ee6b39",
+    "file_extension": "mp4",
+    "advertiser_count": 1,
+    "publisher_count": 88,
+    "first_seen": "2026-11-03T09:56:51.700",
+    "last_seen": "2026-11-29T17:37:46.143",
+    "advertiser_store_id": "com.scopely.monopolygo",
+    "advertiser_icon_128": "976c6a8532787267_128.png"
+  },
+  {
+    "phash": "e9e16dd63239",
+    "md5_hash": "85c54f846fa7443be6c67f48b16752a9",
+    "file_extension": "mp4",
+    "advertiser_count": 1,
+    "publisher_count": 81,
+    "first_seen": "2026-11-01T00:40:44.608",
+    "last_seen": "2026-11-28T21:21:50.460",
+    "advertiser_store_id": "com.zhiliaoapp.musically",
+    "advertiser_icon_128": "d93b2ee16686303e_128.png"
+  },
+  {
+    "phash": "3dbcad81a3cb",
+    "md5_hash": "ac5e053d1162d82aaacf1ef4ddf1e2c0",
+    "file_extension": "webm",
+    "advertiser_count": 1,
+    "publisher_count": 79,
+    "first_seen": "2026-11-01T16:11:30.133",
+    "last_seen": "2026-11-30T23:10:57.493",
+    "advertiser_store_id": "com.diamondlife.slots.vegas.free",
+    "advertiser_icon_128": "d1f8684b23c10f7e_128.png"
+  },
+  {
+    "phash": "33734cdf7020",
+    "md5_hash": "410bf0d0e6542075a244d927a51df52e",
+    "file_extension": "mp4",
+    "advertiser_count": 1,
+    "publisher_count": 79,
+    "first_seen": "2026-11-01T08:03:22.904",
+    "last_seen": "2026-11-30T06:29:06.863",
+    "advertiser_store_id": "com.productmadness.cashmancasino",
+    "advertiser_icon_128": "91f0e56f56464565_128.png"
+  },
+  {
+    "phash": "9a5eeb95a5bd",
+    "md5_hash": "2a48d078e43c3c576866c9239e444f33",
+    "file_extension": "mp4",
+    "advertiser_count": 1,
+    "publisher_count": 77,
+    "first_seen": "2026-11-08T01:17:38.092",
+    "last_seen": "2026-11-29T02:57:14.751",
+    "advertiser_store_id": "com.starbucks.mobilecard",
+    "advertiser_icon_128": "ce7e1152ec3133c6_128.png"
+  },
+  {
+    "phash": "cefa3badcd77",
+    "md5_hash": "eee8a3862753d533795fb3c75f95b0ae",
+    "file_extension": "webm",
+    "advertiser_count": 1,
+    "publisher_count": 73,
+    "first_seen": "2026-11-06T16:45:29.377",
+    "last_seen": "2026-11-30T12:44:00.221",
+    "advertiser_store_id": "com.pdfspeaker.pdfreader.pdfviewer.pdfeditor",
+    "advertiser_icon_128": "bc929269cb6dc19c_128.png"
+  }
+]

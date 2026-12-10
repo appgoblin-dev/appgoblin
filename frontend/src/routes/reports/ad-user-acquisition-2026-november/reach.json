@@ -1,0 +1,1456 @@
+[
+  {
+    "advertiser_name": "Club Vegas Casino Slots Games",
+    "advertiser_store_id": "com.bagelcode.slots1",
+    "advertiser_icon_128": "90b117137e7e71c4_128.png",
+    "advertiser_category": "game_casino",
+    "advertiser_installs": 21703288,
+    "unique_creatives": 77,
+    "unique_publishers": 844,
+    "first_seen": "2026-11-01T08:16:21.811",
+    "last_seen": "2026-11-30T23:59:16.696",
+    "ad_network_domains": [
+      "appodeal.com",
+      "digitalturbine.com",
+      "google.com",
+      "inmobi.com",
+      "liftoff.io"
+    ],
+    "avg_publisher_installs": 10822733.44858523,
+    "mmp_domains": [
+      "adjust.com"
+    ],
+    "top_md5_hashes": [
+      "f96703ecfd1ad249bf557baa06033b44",
+      "3d1a941f86cd3bca2c86e01eca69da06",
+      "43f748ee523b28e02b9684fab2ca1246",
+      "2c06f3294c8a16bccbe0ac1ac56cd771",
+      "b4c918a26fee5a41c9697f462b396d1c"
+    ],
+    "estimated_buying_size_score": 85,
+    "buying_size_tier": "Top"
+  },
+  {
+    "advertiser_name": "TikTok - Videos, Shop & LIVE",
+    "advertiser_store_id": "com.zhiliaoapp.musically",
+    "advertiser_icon_128": "d93b2ee16686303e_128.png",
+    "advertiser_category": "social networking",
+    "advertiser_installs": 4803416640,
+    "unique_creatives": 264,
+    "unique_publishers": 674,
+    "first_seen": "2026-11-01T00:08:54.906",
+    "last_seen": "2026-11-30T23:24:37.514",
+    "ad_network_domains": [
+      "appodeal.com",
+      "bytedance.com",
+      "digitalturbine.com",
+      "google.com",
+      "inmobi.com",
+      "liftoff.io",
+      "mobvista.com",
+      "moloco.com",
+      "smadex.com",
+      "unity.com",
+      "zmaticoo.com"
+    ],
+    "avg_publisher_installs": 55162304.05655836,
+    "mmp_domains": [
+      "appsflyer.com",
+      "onelink.me"
+    ],
+    "top_md5_hashes": [
+      "d398239def4f4b87b393fd18655ddcc5",
+      "26f0c1f6f787963ce7827463ea384e00",
+      "b65a445aa8aee90b942a2ad82ceb0944",
+      "6f12da614fc79232945a7a429dd065fc",
+      "6ebcadee7378ca5935fa0a01dce632de"
+    ],
+    "estimated_buying_size_score": 100,
+    "buying_size_tier": "Top"
+  },
+  {
+    "advertiser_name": "Lotsa Slots - Casino Games",
+    "advertiser_store_id": "com.diamondlife.slots.vegas.free",
+    "advertiser_icon_128": "d1f8684b23c10f7e_128.png",
+    "advertiser_category": "game_casino",
+    "advertiser_installs": 33943689,
+    "unique_creatives": 57,
+    "unique_publishers": 417,
+    "first_seen": "2026-11-01T10:33:27.690",
+    "last_seen": "2026-11-30T23:10:57.493",
+    "ad_network_domains": [
+      "google.com"
+    ],
+    "avg_publisher_installs": 17647379.474605955,
+    "mmp_domains": [
+      "adjust.com"
+    ],
+    "top_md5_hashes": [
+      "ac5e053d1162d82aaacf1ef4ddf1e2c0",
+      "6a64c47a57888733ac7dffa8e0a55bea",
+      "19f0d0d62b0863225a2086527c90fe16",
+      "ba9498eb45c821cd0a721132670f438c",
+      "fe957896457f201e569e257d957dcdd9"
+    ],
+    "estimated_buying_size_score": 43,
+    "buying_size_tier": "Big"
+  },
+  {
+    "advertiser_name": "Warhammer 40,000: Tacticus \u2122",
+    "advertiser_store_id": "com.snowprintstudios.tacticus",
+    "advertiser_icon_128": "b485ed7a1790caa5_128.png",
+    "advertiser_category": "game_strategy",
+    "advertiser_installs": 6034087,
+    "unique_creatives": 31,
+    "unique_publishers": 242,
+    "first_seen": "2026-11-01T10:06:15.437",
+    "last_seen": "2026-11-30T05:02:47.307",
+    "ad_network_domains": [
+      "affle.com",
+      "appodeal.com",
+      "digitalturbine.com",
+      "google.com",
+      "mobvista.com"
+    ],
+    "avg_publisher_installs": 22869428.06768559,
+    "mmp_domains": [
+      "singular.net",
+      "sng.link"
+    ],
+    "top_md5_hashes": [
+      "44abc109395bd134b293b2d3a91e5016",
+      "44abc109395bd134b293b2d3a91e5016",
+      "44abc109395bd134b293b2d3a91e5016",
+      "44abc109395bd134b293b2d3a91e5016",
+      "44abc109395bd134b293b2d3a91e5016"
+    ],
+    "estimated_buying_size_score": 25,
+    "buying_size_tier": "Big"
+  },
+  {
+    "advertiser_name": "PDF Reader - PDF Speaker",
+    "advertiser_store_id": "com.pdfspeaker.pdfreader.pdfviewer.pdfeditor",
+    "advertiser_icon_128": "bc929269cb6dc19c_128.png",
+    "advertiser_category": "tools",
+    "advertiser_installs": 3285654,
+    "unique_creatives": 26,
+    "unique_publishers": 233,
+    "first_seen": "2026-11-06T12:17:25.991",
+    "last_seen": "2026-11-30T17:01:37.012",
+    "ad_network_domains": [
+      "google.com"
+    ],
+    "avg_publisher_installs": 11799838.071917808,
+    "mmp_domains": [
+      "appsflyer.com"
+    ],
+    "top_md5_hashes": [
+      "bf77d805283cc8b927e4585d62ef1a73",
+      "2abf705ae06b12132c2503bf03f9597a",
+      "2abf705ae06b12132c2503bf03f9597a",
+      "cb6beb4c9b9c780fe197ad7b55f9a7be",
+      "cb6beb4c9b9c780fe197ad7b55f9a7be"
+    ],
+    "estimated_buying_size_score": 22,
+    "buying_size_tier": "Big"
+  },
+  {
+    "advertiser_name": "Ibotta: Save & Earn Cash Back",
+    "advertiser_store_id": "com.ibotta.android",
+    "advertiser_icon_128": "85686a97349acd6d_128.png",
+    "advertiser_category": "shopping",
+    "advertiser_installs": 24505461,
+    "unique_creatives": 27,
+    "unique_publishers": 202,
+    "first_seen": "2026-11-01T01:05:19.657",
+    "last_seen": "2026-11-30T21:53:18.174",
+    "ad_network_domains": [
+      "adikteev.com",
+      "appodeal.com",
+      "cas.ai",
+      "digitalturbine.com",
+      "google.com",
+      "inmobi.com",
+      "liftoff.io",
+      "mobvista.com",
+      "moloco.com",
+      "terabox.com",
+      "unity.com",
+      "verve.com"
+    ],
+    "avg_publisher_installs": 12525776.340909092,
+    "mmp_domains": [
+      "appsflyer.com",
+      "onelink.me"
+    ],
+    "top_md5_hashes": [
+      "ce282e5bd298903d076ee029868ddb8a",
+      "9e367392228a3539d4496b9f71ea37be",
+      "ce282e5bd298903d076ee029868ddb8a",
+      "47c86c77ee85ae73416b6e7d3572c142",
+      "468cb1355028bf24d97e5e4c9c9bfd16"
+    ],
+    "estimated_buying_size_score": 23,
+    "buying_size_tier": "Big"
+  },
+  {
+    "advertiser_name": "TikTok Lite - Faster TikTok",
+    "advertiser_store_id": "com.tiktok.lite.go",
+    "advertiser_icon_128": "c3332ccd268eb173_128.png",
+    "advertiser_category": "social networking",
+    "advertiser_installs": 23419120,
+    "unique_creatives": 101,
+    "unique_publishers": 191,
+    "first_seen": "2026-11-01T00:30:31.421",
+    "last_seen": "2026-11-30T09:37:45.808",
+    "ad_network_domains": [
+      "google.com",
+      "liftoff.io",
+      "zmaticoo.com"
+    ],
+    "avg_publisher_installs": 27012814.11678832,
+    "mmp_domains": [
+      "appsflyer.com"
+    ],
+    "top_md5_hashes": [
+      "878fabcf45ec3fb1a4e77c169fef23f3",
+      "bcbf90ca977c195616abb767db4daabb",
+      "8cb962d1c62601d0b5ebfb2d74721ae2",
+      "c70cd488541da382ef5715ee538fe384",
+      "977a1d76c2ecb2f241da5dda19925c29"
+    ],
+    "estimated_buying_size_score": 30,
+    "buying_size_tier": "Big"
+  },
+  {
+    "advertiser_name": "Audible: Audiobooks & Podcasts",
+    "advertiser_store_id": "com.audible.application",
+    "advertiser_icon_128": "907a6f65b1189ec3_128.png",
+    "advertiser_category": "books_and_reference",
+    "advertiser_installs": 277669270,
+    "unique_creatives": 85,
+    "unique_publishers": 165,
+    "first_seen": "2026-11-02T12:52:46.060",
+    "last_seen": "2026-11-30T22:20:00.463",
+    "ad_network_domains": [
+      "affle.com",
+      "amazon.com",
+      "appodeal.com",
+      "digitalturbine.com",
+      "google.com",
+      "liftoff.io",
+      "mobvista.com",
+      "unity.com"
+    ],
+    "avg_publisher_installs": 31048309.25630252,
+    "mmp_domains": [
+      "kochava.com"
+    ],
+    "top_md5_hashes": [
+      "4379ba52cc16354bdf01e607ca22dc7f",
+      "9bc989615ce4848a627dbdb6f8a26861",
+      "880d348a0be3ecd00c0317ac76417fe3",
+      "5d6f5a869f0b1950bece60a474dd211b",
+      "880d348a0be3ecd00c0317ac76417fe3"
+    ],
+    "estimated_buying_size_score": 27,
+    "buying_size_tier": "Big"
+  },
+  {
+    "advertiser_name": "Plex: Find Movies & TV Shows",
+    "advertiser_store_id": "com.plexapp.android",
+    "advertiser_icon_128": "808c3f7bd0876f68_128.png",
+    "advertiser_category": "entertainment",
+    "advertiser_installs": 118065378,
+    "unique_creatives": 33,
+    "unique_publishers": 161,
+    "first_seen": "2026-11-01T00:45:07.795",
+    "last_seen": "2026-11-30T21:53:04.744",
+    "ad_network_domains": [
+      "affle.com",
+      "appodeal.com",
+      "digitalturbine.com",
+      "google.com",
+      "liftoff.io",
+      "mobvista.com",
+      "smadex.com"
+    ],
+    "avg_publisher_installs": 42748493.496503495,
+    "mmp_domains": [
+      "kochava.com"
+    ],
+    "top_md5_hashes": [
+      "f9b6f38dac8a9090409d5d0805f8bb22",
+      "8559abf68262fd2b97dc742f44109569",
+      "b7076c32403aecd3f2be2d939a7120d3",
+      "47f07c8d542a55517447389a65e2d7d0",
+      "185febb4cddd0f0ababd05d86830d301"
+    ],
+    "estimated_buying_size_score": 19,
+    "buying_size_tier": "Medium"
+  },
+  {
+    "advertiser_name": "Zynga Poker- Texas Holdem Game",
+    "advertiser_store_id": "com.zynga.livepoker",
+    "advertiser_icon_128": "87d8686129973b97_128.png",
+    "advertiser_category": "game_card",
+    "advertiser_installs": 95541743,
+    "unique_creatives": 14,
+    "unique_publishers": 143,
+    "first_seen": "2026-11-01T00:33:01.754",
+    "last_seen": "2026-11-15T22:52:21.536",
+    "ad_network_domains": [
+      "google.com"
+    ],
+    "avg_publisher_installs": 26777828.896174863,
+    "mmp_domains": [
+      "adjust.com",
+      "appsflyer.com"
+    ],
+    "top_md5_hashes": [
+      "de90572af58755ee4282d22b4679591b",
+      "f50f0b48b5d956b9ca676ca807805b06",
+      "de90572af58755ee4282d22b4679591b",
+      "de90572af58755ee4282d22b4679591b",
+      "f50f0b48b5d956b9ca676ca807805b06"
+    ],
+    "estimated_buying_size_score": 12,
+    "buying_size_tier": "Medium"
+  },
+  {
+    "advertiser_name": "Universal TV Remote Controller",
+    "advertiser_store_id": "ai.metaverselabs.universalremoteandroid",
+    "advertiser_icon_128": "e1969e9a9a9898ce_128.png",
+    "advertiser_category": "tools",
+    "advertiser_installs": 6203202,
+    "unique_creatives": 41,
+    "unique_publishers": 111,
+    "first_seen": "2026-11-12T13:38:17.978",
+    "last_seen": "2026-11-30T12:44:00.221",
+    "ad_network_domains": [
+      "google.com"
+    ],
+    "avg_publisher_installs": 7685951.5407407405,
+    "mmp_domains": [
+      "adjust.com",
+      "appsflyer.com"
+    ],
+    "top_md5_hashes": [
+      "ef7fdc00c46a280b03dd1d537cc55a17",
+      "b677c742eeb7a06596d0b645a4d650cb",
+      "bbca3e6e674682cc32680c9848db322d",
+      "7e1fb83672cc742744361d65b4e1d05f",
+      "528770abdf75d1bfa5128782f7a5498a"
+    ],
+    "estimated_buying_size_score": 13,
+    "buying_size_tier": "Medium"
+  },
+  {
+    "advertiser_name": "Fetch: Earn Rewards Every Day",
+    "advertiser_store_id": "com.fetchrewards.fetchrewards.hop",
+    "advertiser_icon_128": "ec6c939370c98d78_128.png",
+    "advertiser_category": "shopping",
+    "advertiser_installs": 31269017,
+    "unique_creatives": 19,
+    "unique_publishers": 99,
+    "first_seen": "2026-11-03T14:23:20.410",
+    "last_seen": "2026-11-29T01:37:24.367",
+    "ad_network_domains": [
+      "bidease.com",
+      "digitalturbine.com",
+      "google.com"
+    ],
+    "avg_publisher_installs": 26069215.164305948,
+    "mmp_domains": [
+      "appsflyer.com"
+    ],
+    "top_md5_hashes": [
+      "e397efb296890b8808bbddac147cfc32",
+      "ce42d82193eac5fde6b361640b5c6892",
+      "de0b3d5c791757675333291ae44c29ad",
+      "3f537c4862bb07c077763f53d7532a42",
+      "46aaabc6ef744c7c3d334cf4e440e565"
+    ],
+    "estimated_buying_size_score": 10,
+    "buying_size_tier": "Medium"
+  },
+  {
+    "advertiser_name": "MoboReader: Good Web Novel",
+    "advertiser_store_id": "com.changdu.ereader",
+    "advertiser_icon_128": "adc6d0392bce2cd2_128.png",
+    "advertiser_category": "books_and_reference",
+    "advertiser_installs": 9768529,
+    "unique_creatives": 22,
+    "unique_publishers": 90,
+    "first_seen": "2026-11-12T16:53:13.272",
+    "last_seen": "2026-11-29T01:37:24.367",
+    "ad_network_domains": [
+      "amazon.com",
+      "digitalturbine.com",
+      "google.com",
+      "joyy.com",
+      "mobvista.com",
+      "moloco.com",
+      "unity.com"
+    ],
+    "avg_publisher_installs": 19345566.84761905,
+    "mmp_domains": [
+      "appmetrica.yandex.com",
+      "appsflyer.com",
+      "metrica.yandex.com",
+      "onelink.me"
+    ],
+    "top_md5_hashes": [
+      "3424d3dce1bc619ea27a0165320bb9ff",
+      "3b5f0ac8d382840d7dcbc3862518014a",
+      "3b5f0ac8d382840d7dcbc3862518014a",
+      "3b5f0ac8d382840d7dcbc3862518014a",
+      "3b5f0ac8d382840d7dcbc3862518014a"
+    ],
+    "estimated_buying_size_score": 10,
+    "buying_size_tier": "Medium"
+  },
+  {
+    "advertiser_name": "MONOPOLY GO!",
+    "advertiser_store_id": "com.scopely.monopolygo",
+    "advertiser_icon_128": "976c6a8532787267_128.png",
+    "advertiser_category": "game_board",
+    "advertiser_installs": 133240648,
+    "unique_creatives": 37,
+    "unique_publishers": 90,
+    "first_seen": "2026-11-03T00:08:05.383",
+    "last_seen": "2026-11-30T10:03:58.360",
+    "ad_network_domains": [
+      "appodeal.com",
+      "bigabid.com",
+      "digitalturbine.com",
+      "liftoff.io",
+      "unity.com",
+      "yandex.com",
+      "zmaticoo.com"
+    ],
+    "avg_publisher_installs": 15635113.053380784,
+    "mmp_domains": [
+      "adjust.com"
+    ],
+    "top_md5_hashes": [
+      "57eaedee3cc762c85c30324fd6f2f22c",
+      "79fbcf0d5da6965303c294353b06b6ca",
+      "753d94ab8401fd6f1aeaed42b5a8a14a",
+      "8d4545532ad808058e5f5e8bf1f409f7",
+      "09df47fd87f67586ff5b686c43ee6b39"
+    ],
+    "estimated_buying_size_score": 13,
+    "buying_size_tier": "Medium"
+  },
+  {
+    "advertiser_name": "Phantom: Trading Wallet",
+    "advertiser_store_id": "app.phantom",
+    "advertiser_icon_128": "951e7ac2076ddc94_128.png",
+    "advertiser_category": "finance",
+    "advertiser_installs": 20495161,
+    "unique_creatives": 41,
+    "unique_publishers": 82,
+    "first_seen": "2026-11-13T09:40:33.537",
+    "last_seen": "2026-11-27T06:49:31.136",
+    "ad_network_domains": [
+      "appodeal.com",
+      "digitalturbine.com",
+      "google.com",
+      "liftoff.io",
+      "moloco.com"
+    ],
+    "avg_publisher_installs": 13555175.714814816,
+    "mmp_domains": [
+      "appsflyer.com"
+    ],
+    "top_md5_hashes": [
+      "c24c715032657db7ab9dfeb4ba84cc84",
+      "5c239fceb315a38ecc8a93ea10a38ff7",
+      "79fc7ff5154dc7f6dfe6bcfd7412be47",
+      "5c239fceb315a38ecc8a93ea10a38ff7",
+      "c24c715032657db7ab9dfeb4ba84cc84"
+    ],
+    "estimated_buying_size_score": 12,
+    "buying_size_tier": "Medium"
+  },
+  {
+    "advertiser_name": "Pixel Starships\u2122",
+    "advertiser_store_id": "com.savysoda.pixelstarships",
+    "advertiser_icon_128": "a828d43f2fc1b23d_128.png",
+    "advertiser_category": "game_strategy",
+    "advertiser_installs": 4549477,
+    "unique_creatives": 8,
+    "unique_publishers": 71,
+    "first_seen": "2026-11-01T05:36:44.467",
+    "last_seen": "2026-11-24T02:39:49.225",
+    "ad_network_domains": [
+      "google.com"
+    ],
+    "avg_publisher_installs": 18529253.30263158,
+    "mmp_domains": [
+      "appsflyer.com",
+      "metrica.yandex.com"
+    ],
+    "top_md5_hashes": [
+      "a2a44172a1b3aa330d5603608787c388",
+      "1ff9ace080ff351e48934763528de909",
+      "48253b81f9a900c123536e975e1cbaea",
+      "4149d84ab33d00cde60a39a9abee9caa",
+      "48253b81f9a900c123536e975e1cbaea"
+    ],
+    "estimated_buying_size_score": 5,
+    "buying_size_tier": "Medium"
+  },
+  {
+    "advertiser_name": "Cashman Casino Slots Games",
+    "advertiser_store_id": "com.productmadness.cashmancasino",
+    "advertiser_icon_128": "91f0e56f56464565_128.png",
+    "advertiser_category": "game_casino",
+    "advertiser_installs": 22345989,
+    "unique_creatives": 29,
+    "unique_publishers": 69,
+    "first_seen": "2026-11-01T08:03:22.904",
+    "last_seen": "2026-11-30T06:29:06.863",
+    "ad_network_domains": [
+      "appodeal.com",
+      "bigabid.com",
+      "digitalturbine.com",
+      "google.com",
+      "liftoff.io",
+      "moloco.com"
+    ],
+    "avg_publisher_installs": 28462851.464,
+    "mmp_domains": [
+      "appsflyer.com"
+    ],
+    "top_md5_hashes": [
+      "410bf0d0e6542075a244d927a51df52e",
+      "410bf0d0e6542075a244d927a51df52e",
+      "1dff4e8ea8cdc96534ffc67fe01bb931",
+      "410bf0d0e6542075a244d927a51df52e",
+      "410bf0d0e6542075a244d927a51df52e"
+    ],
+    "estimated_buying_size_score": 9,
+    "buying_size_tier": "Medium"
+  },
+  {
+    "advertiser_name": "eBooks: Audio Books",
+    "advertiser_store_id": "com.ebook.reader.pdf.book.ebookreader",
+    "advertiser_icon_128": "b19183399d633c67_128.png",
+    "advertiser_category": "books_and_reference",
+    "advertiser_installs": 4674181,
+    "unique_creatives": 18,
+    "unique_publishers": 69,
+    "first_seen": "2026-11-12T14:40:39.420",
+    "last_seen": "2026-11-30T23:54:51.300",
+    "ad_network_domains": [
+      "google.com"
+    ],
+    "avg_publisher_installs": 4651530.49382716,
+    "mmp_domains": [
+      "appsflyer.com"
+    ],
+    "top_md5_hashes": [
+      "08d069c1e31b27bc9002263416c0be8b",
+      "5ba58250a5c1057de75c85728f106ac4",
+      "0e15c9bbfc7c1b3b6bf6a4d275721c13",
+      "08d069c1e31b27bc9002263416c0be8b",
+      "08d069c1e31b27bc9002263416c0be8b"
+    ],
+    "estimated_buying_size_score": 6,
+    "buying_size_tier": "Medium"
+  },
+  {
+    "advertiser_name": "Gangster Game Grand Mafia City",
+    "advertiser_store_id": "com.gangter.world.gr",
+    "advertiser_icon_128": "e34ccce0422f96f3_128.png",
+    "advertiser_category": "game_adventure",
+    "advertiser_installs": 19998784,
+    "unique_creatives": 12,
+    "unique_publishers": 65,
+    "first_seen": "2026-11-08T07:21:42.166",
+    "last_seen": "2026-11-24T13:30:05.302",
+    "ad_network_domains": [
+      "google.com"
+    ],
+    "avg_publisher_installs": 9739660.263157895,
+    "mmp_domains": [
+      "branch.io"
+    ],
+    "top_md5_hashes": [
+      "4a9e12d5329975f6be4c7a4dd585bffc",
+      "4a9e12d5329975f6be4c7a4dd585bffc",
+      "0e22d5a1061a8ac14880eb595c875b89",
+      "57dcd82dd3f91801f132f5be2e12eeef",
+      "4a9e12d5329975f6be4c7a4dd585bffc"
+    ],
+    "estimated_buying_size_score": 5,
+    "buying_size_tier": "Medium"
+  },
+  {
+    "advertiser_name": "Bigo Live - Live Streaming App",
+    "advertiser_store_id": "sg.bigo.live",
+    "advertiser_icon_128": "840f052f55ee54f9_128.png",
+    "advertiser_category": "social networking",
+    "advertiser_installs": 852034579,
+    "unique_creatives": 46,
+    "unique_publishers": 65,
+    "first_seen": "2026-11-01T07:01:31.194",
+    "last_seen": "2026-11-29T06:00:43.707",
+    "ad_network_domains": [
+      "bidease.com",
+      "digitalturbine.com",
+      "google.com",
+      "unity.com",
+      "yandex.com"
+    ],
+    "avg_publisher_installs": 20201572.77027027,
+    "mmp_domains": [
+      "appsflyer.com"
+    ],
+    "top_md5_hashes": [
+      "b2a5686280d6784eadcec970563bc219",
+      "b2a5686280d6784eadcec970563bc219",
+      "5f497feb9554584a99e4c31feafebcdc",
+      "5471d50888435c4f89cd7cf406ade223",
+      "b2a5686280d6784eadcec970563bc219"
+    ],
+    "estimated_buying_size_score": 11,
+    "buying_size_tier": "Medium"
+  },
+  {
+    "advertiser_name": "Archers Online: PvP",
+    "advertiser_store_id": "com.byril.stickmanarcher",
+    "advertiser_icon_128": "bcb7c8c3884d86e6_128.png",
+    "advertiser_category": "game_action",
+    "advertiser_installs": 17075247,
+    "unique_creatives": 17,
+    "unique_publishers": 65,
+    "first_seen": "2026-11-01T11:19:19.527",
+    "last_seen": "2026-11-21T07:37:11.990",
+    "ad_network_domains": [
+      "google.com"
+    ],
+    "avg_publisher_installs": 9897815.065789474,
+    "mmp_domains": [
+      "adjust.com",
+      "appmetrica.yandex.com",
+      "appsflyer.com"
+    ],
+    "top_md5_hashes": [
+      "2a2707d36da1bec2c23947f79a12db5a",
+      "2a2707d36da1bec2c23947f79a12db5a",
+      "2a2707d36da1bec2c23947f79a12db5a",
+      "2a2707d36da1bec2c23947f79a12db5a",
+      "e39fc6010ca2f4f2def0b517ed813ac1"
+    ],
+    "estimated_buying_size_score": 6,
+    "buying_size_tier": "Medium"
+  },
+  {
+    "advertiser_name": "BetterSpeak: AI Language Tutor",
+    "advertiser_store_id": "hubx.speak.now",
+    "advertiser_icon_128": "c11f5ac635e12771_128.png",
+    "advertiser_category": "education",
+    "advertiser_installs": 5099359,
+    "unique_creatives": 11,
+    "unique_publishers": 57,
+    "first_seen": "2026-11-02T02:50:17.987",
+    "last_seen": "2026-11-12T11:04:51.098",
+    "ad_network_domains": [
+      "google.com"
+    ],
+    "avg_publisher_installs": 11256412.878787879,
+    "mmp_domains": [
+      "appsflyer.com"
+    ],
+    "top_md5_hashes": [
+      "e00f876055ec8a3daacd6aea36991336",
+      "e00f876055ec8a3daacd6aea36991336",
+      "e00f876055ec8a3daacd6aea36991336",
+      "e00f876055ec8a3daacd6aea36991336",
+      "e00f876055ec8a3daacd6aea36991336"
+    ],
+    "estimated_buying_size_score": 4,
+    "buying_size_tier": "Medium"
+  },
+  {
+    "advertiser_name": "Ball Sort - Color Puz Game",
+    "advertiser_store_id": "ball.sort.color.puz.game.puzzle",
+    "advertiser_icon_128": "cc4b4b363636193e_128.png",
+    "advertiser_category": "game_puzzle",
+    "advertiser_installs": 59495203,
+    "unique_creatives": 12,
+    "unique_publishers": 53,
+    "first_seen": "2026-11-01T16:25:27.755",
+    "last_seen": "2026-11-29T19:53:28.610",
+    "ad_network_domains": [
+      "google.com"
+    ],
+    "avg_publisher_installs": 5845290.791044776,
+    "mmp_domains": [
+      "adjust.com",
+      "appsflyer.com"
+    ],
+    "top_md5_hashes": [
+      "db6894161a40095202e369492dbda852",
+      "db6894161a40095202e369492dbda852",
+      "db6894161a40095202e369492dbda852",
+      "7ea10c1af6856aa277acb54bf84a025b",
+      "f63b146ec346e73ea2c3aceade45ab5b"
+    ],
+    "estimated_buying_size_score": 4,
+    "buying_size_tier": "Medium"
+  },
+  {
+    "advertiser_name": "Happy Color\u00ae: Color by Number",
+    "advertiser_store_id": "com.pixel.art.coloring.color.number",
+    "advertiser_icon_128": "f094cd1c9cfc318b_128.png",
+    "advertiser_category": "game_board",
+    "advertiser_installs": 351174219,
+    "unique_creatives": 24,
+    "unique_publishers": 47,
+    "first_seen": "2026-11-01T12:41:07.347",
+    "last_seen": "2026-11-30T10:01:54.358",
+    "ad_network_domains": [
+      "google.com"
+    ],
+    "avg_publisher_installs": 17221018.949152544,
+    "mmp_domains": [
+      "adjust.com",
+      "appmetrica.yandex.com",
+      "metrica.yandex.com"
+    ],
+    "top_md5_hashes": [
+      "d212990a769eebf5664930b87eed2090",
+      "b8130b52e16db368be431c6e71c3c1b2",
+      "2a74e97918aad36678c4f1b92ad61460",
+      "79df35906df94ab3354a1332128a77da",
+      "79df35906df94ab3354a1332128a77da"
+    ],
+    "estimated_buying_size_score": 5,
+    "buying_size_tier": "Medium"
+  },
+  {
+    "advertiser_name": "Norton VPN \u2013 Fast & Secure",
+    "advertiser_store_id": "com.symantec.securewifi",
+    "advertiser_icon_128": "e1b49bc592cb9459_128.png",
+    "advertiser_category": "tools",
+    "advertiser_installs": 43899051,
+    "unique_creatives": 15,
+    "unique_publishers": 47,
+    "first_seen": "2026-11-02T18:24:06.459",
+    "last_seen": "2026-11-23T07:58:51.618",
+    "ad_network_domains": [
+      "google.com"
+    ],
+    "avg_publisher_installs": 15502070.92,
+    "mmp_domains": [
+      "singular.net"
+    ],
+    "top_md5_hashes": [
+      "bd0e6a86a1b7bfa6064155b2bd806a2c",
+      "bd0e6a86a1b7bfa6064155b2bd806a2c",
+      "72aed6071ab415d42539b6823c23f4b7",
+      "a72c21b957f0ba39bf0907f871349585",
+      "70e2c5f23b4dfa46ab62aab524bce11f"
+    ],
+    "estimated_buying_size_score": 4,
+    "buying_size_tier": "Medium"
+  },
+  {
+    "advertiser_name": "CARFAX - New & Used Cars",
+    "advertiser_store_id": "com.carfax.consumer",
+    "advertiser_icon_128": "9b646db34c399632_128.png",
+    "advertiser_category": "auto_and_vehicles",
+    "advertiser_installs": 8518319,
+    "unique_creatives": 20,
+    "unique_publishers": 46,
+    "first_seen": "2026-11-01T15:05:32.813",
+    "last_seen": "2026-11-30T10:52:10.047",
+    "ad_network_domains": [
+      "criteo.com",
+      "google.com"
+    ],
+    "avg_publisher_installs": 71922036.58227848,
+    "mmp_domains": [
+      "appsflyer.com"
+    ],
+    "top_md5_hashes": [
+      "70a726ea482714d4e55c9c112abaa211",
+      "70a726ea482714d4e55c9c112abaa211",
+      "766f06a614fefbcc205eca862bb6a0bf",
+      "773f76c3f9fb27f93118a7f4632f702c",
+      "33c3fa34e7516eda7886c7649ce6a473"
+    ],
+    "estimated_buying_size_score": 5,
+    "buying_size_tier": "Medium"
+  },
+  {
+    "advertiser_name": "IPTV Player - Smart Live TV",
+    "advertiser_store_id": "ai.metaverse.iptv.smartplayer.onlinetv",
+    "advertiser_icon_128": "c4624a356d1f1f72_128.png",
+    "advertiser_category": "entertainment",
+    "advertiser_installs": 42034231,
+    "unique_creatives": 21,
+    "unique_publishers": 46,
+    "first_seen": "2026-11-01T14:31:31.460",
+    "last_seen": "2026-11-24T05:25:44.098",
+    "ad_network_domains": [
+      "google.com"
+    ],
+    "avg_publisher_installs": 4099671.410714286,
+    "mmp_domains": [
+      "adjust.com"
+    ],
+    "top_md5_hashes": [
+      "87bfdd827a4264716a9f1b0ed3dc7e0f",
+      "4e51ce7c3071198b08035f53e68f9ae2",
+      "059abf47926e75d62f4ce37bb417d846",
+      "78aa6c167e9a6eb56210e43adcc54931",
+      "678e3df77fbec35934246be0751d03b8"
+    ],
+    "estimated_buying_size_score": 5,
+    "buying_size_tier": "Medium"
+  },
+  {
+    "advertiser_name": "Artmate: Drawing Together",
+    "advertiser_store_id": "com.trace.art.draw.drawing.paint",
+    "advertiser_icon_128": "eaeca513d63c6944_128.png",
+    "advertiser_category": "art_and_design",
+    "advertiser_installs": 21685795,
+    "unique_creatives": 18,
+    "unique_publishers": 45,
+    "first_seen": "2026-11-03T04:12:30.289",
+    "last_seen": "2026-11-30T22:06:08.107",
+    "ad_network_domains": [
+      "google.com"
+    ],
+    "avg_publisher_installs": 10801926.709677419,
+    "mmp_domains": [
+      "appmetrica.yandex.com",
+      "appsflyer.com"
+    ],
+    "top_md5_hashes": [
+      "66afddfdaffe230e489d329fb2515856",
+      "ca9b83d4454011af1833f8ac66809c11",
+      "0f69442aab7e8ef20a8feddeffcd527a",
+      "19056dcfee9bdb3b56d97522bdf34557",
+      "c6f9d173f89c204c181ca37111997c4f"
+    ],
+    "estimated_buying_size_score": 4,
+    "buying_size_tier": "Medium"
+  },
+  {
+    "advertiser_name": "Starbucks",
+    "advertiser_store_id": "com.starbucks.mobilecard",
+    "advertiser_icon_128": "ce7e1152ec3133c6_128.png",
+    "advertiser_category": "food_and_drink",
+    "advertiser_installs": 48856409,
+    "unique_creatives": 16,
+    "unique_publishers": 44,
+    "first_seen": "2026-11-01T11:40:11.727",
+    "last_seen": "2026-11-30T05:55:21.854",
+    "ad_network_domains": [
+      "appodeal.com",
+      "digitalturbine.com",
+      "google.com",
+      "inmobi.com",
+      "moloco.com"
+    ],
+    "avg_publisher_installs": 65308239.41935484,
+    "mmp_domains": [
+      "app.link",
+      "branch.io",
+      "impression.link"
+    ],
+    "top_md5_hashes": [
+      "2dc7b6312a7f27948ca9bdae8e61494d",
+      "7bf0fb3bd1b40266e8a3d168c0713630",
+      "567f9486dbefceafca26ae5b3c3d9c21",
+      "fc0b01a8882d08cc22750c7f6747e5b9",
+      "7bb0e1e386bb12be6db4562f9372c610"
+    ],
+    "estimated_buying_size_score": 5,
+    "buying_size_tier": "Medium"
+  },
+  {
+    "advertiser_name": "NaukNauk: Bring Fandom to Life",
+    "advertiser_store_id": "com.nauknauk.mobile.nauknauk_mobile",
+    "advertiser_icon_128": "d07e2dc1d0c7d03e_128.png",
+    "advertiser_category": "entertainment",
+    "advertiser_installs": 2011324,
+    "unique_creatives": 25,
+    "unique_publishers": 42,
+    "first_seen": "2026-11-14T20:47:49.399",
+    "last_seen": "2026-11-27T05:11:29.805",
+    "ad_network_domains": [
+      "google.com"
+    ],
+    "avg_publisher_installs": 4509731.155172414,
+    "mmp_domains": [
+      "appsflyer.com"
+    ],
+    "top_md5_hashes": [
+      "b2eb2838da1df0c48c23fc9d433bb813",
+      "85c423cb408f094ef8ffabebc149a99f",
+      "fe182adb9636894f172ecc281a76c425",
+      "af4b5f01e215a631070714d500c4eebe",
+      "af4b5f01e215a631070714d500c4eebe"
+    ],
+    "estimated_buying_size_score": 5,
+    "buying_size_tier": "Medium"
+  },
+  {
+    "advertiser_name": "Pokerrrr 2: Texas Holdem Poker",
+    "advertiser_store_id": "com.ptfarm.pokerrrr",
+    "advertiser_icon_128": "b867c39d3c60618f_128.png",
+    "advertiser_category": "game_card",
+    "advertiser_installs": 3792002,
+    "unique_creatives": 13,
+    "unique_publishers": 42,
+    "first_seen": "2026-11-08T03:08:35.235",
+    "last_seen": "2026-11-29T05:44:14.466",
+    "ad_network_domains": [
+      "google.com"
+    ],
+    "avg_publisher_installs": 7612863.936170213,
+    "mmp_domains": [
+      "appsflyer.com"
+    ],
+    "top_md5_hashes": [
+      "0561ad98199f008b90708c15c5c3091d",
+      "0561ad98199f008b90708c15c5c3091d",
+      "afd50e3c2e5244a789d0f403ad121e93",
+      "74f62d9a15f80aae68262af3b160491c",
+      "0561ad98199f008b90708c15c5c3091d"
+    ],
+    "estimated_buying_size_score": 3,
+    "buying_size_tier": "Medium"
+  },
+  {
+    "advertiser_name": "WSOP Poker: Texas Holdem Game",
+    "advertiser_store_id": "com.playtika.wsop.gp",
+    "advertiser_icon_128": "d1da4e63109de64b_128.png",
+    "advertiser_category": "game_card",
+    "advertiser_installs": 83489543,
+    "unique_creatives": 7,
+    "unique_publishers": 42,
+    "first_seen": "2026-11-12T13:05:09.985",
+    "last_seen": "2026-11-30T19:03:00.674",
+    "ad_network_domains": [
+      "google.com"
+    ],
+    "avg_publisher_installs": 11319557.613636363,
+    "mmp_domains": [
+      "appsflyer.com"
+    ],
+    "top_md5_hashes": [
+      "9fd33d758a9868ffa65fe6d510bc2dfc",
+      "4bc4b44b84039653dfd5c77b9caeb58b",
+      "63a4b15df55f5bf535f1da3aabd3bfb6",
+      "9fd33d758a9868ffa65fe6d510bc2dfc",
+      "9fd33d758a9868ffa65fe6d510bc2dfc"
+    ],
+    "estimated_buying_size_score": 2,
+    "buying_size_tier": "Medium"
+  },
+  {
+    "advertiser_name": "Drivio: DMV Practice Test 2027",
+    "advertiser_store_id": "com.licency.driving.test",
+    "advertiser_icon_128": "b0b143434d8f5757_128.png",
+    "advertiser_category": "education",
+    "advertiser_installs": 188376,
+    "unique_creatives": 3,
+    "unique_publishers": 42,
+    "first_seen": "2026-11-01T10:57:24.815",
+    "last_seen": "2026-11-09T02:08:24.656",
+    "ad_network_domains": [
+      "google.com"
+    ],
+    "avg_publisher_installs": 7339978.409090909,
+    "mmp_domains": [
+      "adjust.com"
+    ],
+    "top_md5_hashes": [
+      "758fdb643a5e732f9b410e9a2bffb56f",
+      "19c66bb11580052ab760b9f6fe138f94",
+      "758fdb643a5e732f9b410e9a2bffb56f",
+      "81808cbf05f846002620620889ee45f9",
+      "758fdb643a5e732f9b410e9a2bffb56f"
+    ],
+    "estimated_buying_size_score": 1,
+    "buying_size_tier": "Medium"
+  },
+  {
+    "advertiser_name": "OfferUp Buy & Sell Marketplace",
+    "advertiser_store_id": "com.offerup",
+    "advertiser_icon_128": "c4c23a3dc5c27a3d_128.png",
+    "advertiser_category": "shopping",
+    "advertiser_installs": 84719521,
+    "unique_creatives": 38,
+    "unique_publishers": 39,
+    "first_seen": "2026-11-03T13:17:27.348",
+    "last_seen": "2026-11-30T06:50:56.278",
+    "ad_network_domains": [
+      "appodeal.com",
+      "digitalturbine.com",
+      "google.com",
+      "moloco.com"
+    ],
+    "avg_publisher_installs": 19519027.136363637,
+    "mmp_domains": [
+      "appsflyer.com",
+      "branch.io"
+    ],
+    "top_md5_hashes": [
+      "3c8b9a8ae511730d4e4444b5a5dd1dce",
+      "0020e0b4bbb727f45c8775443ae80340",
+      "a811aee6becb8ec4c24cb8c810546ae2",
+      "a07eeea6f370f3f2248c639d36b57adf",
+      "7d3b856fb25d888c1c15979c7f7459be"
+    ],
+    "estimated_buying_size_score": 8,
+    "buying_size_tier": "Medium"
+  },
+  {
+    "advertiser_name": "Gin Rummy Plus: Fun Card Game",
+    "advertiser_store_id": "net.peakgames.ginrummyplus",
+    "advertiser_icon_128": "818d1e7a6b2eb5a1_128.png",
+    "advertiser_category": "game_card",
+    "advertiser_installs": 20426759,
+    "unique_creatives": 12,
+    "unique_publishers": 39,
+    "first_seen": "2026-11-04T12:19:14.961",
+    "last_seen": "2026-11-30T10:12:19.487",
+    "ad_network_domains": [
+      "google.com"
+    ],
+    "avg_publisher_installs": 15314815.765957447,
+    "mmp_domains": [
+      "appsflyer.com"
+    ],
+    "top_md5_hashes": [
+      "7605b143676475ad025033d49051c47a",
+      "ead679158463dd6eeeeac109f0100e6a",
+      "0781a53c0b34cf13b9dedd00c6b36cca",
+      "33ca844f54619de73bb8646b16aba387",
+      "f5a8b28411bd50bb211bc086a61e1586"
+    ],
+    "estimated_buying_size_score": 3,
+    "buying_size_tier": "Medium"
+  },
+  {
+    "advertiser_name": "Solitaire",
+    "advertiser_store_id": "solitaire.card.games.free.klondike.solitaire.classic.fun",
+    "advertiser_icon_128": "c0ca3e9363351f4e_128.png",
+    "advertiser_category": "game_card",
+    "advertiser_installs": 9146402,
+    "unique_creatives": 17,
+    "unique_publishers": 38,
+    "first_seen": "2026-11-15T08:35:43.253",
+    "last_seen": "2026-11-25T11:26:19.689",
+    "ad_network_domains": [
+      "google.com"
+    ],
+    "avg_publisher_installs": 6684233.444444444,
+    "mmp_domains": [
+      "appmetrica.yandex.com",
+      "appsflyer.com",
+      "metrica.yandex.com"
+    ],
+    "top_md5_hashes": [
+      "21832e5844adf53942cf7b7e7cc65682",
+      "742196f8314da6ef2a0c976346a8dc70",
+      "83023647618416ce39b060147be8bf74",
+      "742196f8314da6ef2a0c976346a8dc70",
+      "1d97e396a9f8ecfdb654950939b81ab9"
+    ],
+    "estimated_buying_size_score": 3,
+    "buying_size_tier": "Medium"
+  },
+  {
+    "advertiser_name": "ABCmouse: Kids Learning Games",
+    "advertiser_store_id": "com.aofl.abcmouse",
+    "advertiser_icon_128": "b18e736586c99a9c_128.png",
+    "advertiser_category": "education",
+    "advertiser_installs": 6293529,
+    "unique_creatives": 12,
+    "unique_publishers": 36,
+    "first_seen": "2026-11-03T14:32:07.626",
+    "last_seen": "2026-11-30T07:55:08.494",
+    "ad_network_domains": [
+      "google.com"
+    ],
+    "avg_publisher_installs": 21581075.0625,
+    "mmp_domains": [
+      "adjust.com"
+    ],
+    "top_md5_hashes": [
+      "363c079dd500131e7d31566dd8242aae",
+      "d420ff413017f8ab3a19a38bc00db9ad",
+      "59a37d1dd32799dff7abdb15e3230e9a",
+      "d420ff413017f8ab3a19a38bc00db9ad",
+      "b1292be51ca4e629a3ae24ccbd82e99d"
+    ],
+    "estimated_buying_size_score": 2,
+    "buying_size_tier": "Medium"
+  },
+  {
+    "advertiser_name": "Pixel Builder - Picture Puzzle",
+    "advertiser_store_id": "com.picture.puzzle.game.jigsaw.puzzle.building.pixel.builder",
+    "advertiser_icon_128": "b3e34d0c584f9cc9_128.png",
+    "advertiser_category": "game_puzzle",
+    "advertiser_installs": 383921,
+    "unique_creatives": 12,
+    "unique_publishers": 34,
+    "first_seen": "2026-11-02T13:50:31.629",
+    "last_seen": "2026-11-30T08:40:43.211",
+    "ad_network_domains": [
+      "google.com"
+    ],
+    "avg_publisher_installs": 15328545.525,
+    "mmp_domains": null,
+    "top_md5_hashes": [
+      "bb5807b9b8c5d9e6510ad9adede5dc99",
+      "bb5807b9b8c5d9e6510ad9adede5dc99",
+      "401269a4b2c7682ff5481bc9e12f7d37",
+      "bb5807b9b8c5d9e6510ad9adede5dc99",
+      "b69197e0037d1c704aaed0dc874767b5"
+    ],
+    "estimated_buying_size_score": 2,
+    "buying_size_tier": "Medium"
+  },
+  {
+    "advertiser_name": "Flightsky: Flight Tracker 3D",
+    "advertiser_store_id": "com.live.flight.tracker",
+    "advertiser_icon_128": "d29c64e319cdc636_128.png",
+    "advertiser_category": "travel_and_local",
+    "advertiser_installs": 1827502,
+    "unique_creatives": 10,
+    "unique_publishers": 33,
+    "first_seen": "2026-11-03T08:49:33.935",
+    "last_seen": "2026-11-28T00:43:40.637",
+    "ad_network_domains": [
+      "google.com"
+    ],
+    "avg_publisher_installs": 8653609.783783784,
+    "mmp_domains": [
+      "adjust.com"
+    ],
+    "top_md5_hashes": [
+      "29e6e9bcbc950a0cef68e473fc47ff54",
+      "a09870990365af0de81b8935eb5250dc",
+      "a09870990365af0de81b8935eb5250dc",
+      "547123ad2dabef888f5aebbd47955b1f",
+      "29e6e9bcbc950a0cef68e473fc47ff54"
+    ],
+    "estimated_buying_size_score": 2,
+    "buying_size_tier": "Medium"
+  },
+  {
+    "advertiser_name": "Money Manager: Expense Planner",
+    "advertiser_store_id": "com.money.tracker.budget.planner.expense.manager.saver",
+    "advertiser_icon_128": "874c38a36dbc72d8_128.png",
+    "advertiser_category": "finance",
+    "advertiser_installs": 2836388,
+    "unique_creatives": 24,
+    "unique_publishers": 31,
+    "first_seen": "2026-11-20T18:56:35.640",
+    "last_seen": "2026-11-27T01:42:12.162",
+    "ad_network_domains": [
+      "google.com"
+    ],
+    "avg_publisher_installs": 35942801.28571428,
+    "mmp_domains": [
+      "adjust.com",
+      "appsflyer.com"
+    ],
+    "top_md5_hashes": [
+      "753998ee5ce350d60488d7be56c3937b",
+      "753998ee5ce350d60488d7be56c3937b",
+      "753998ee5ce350d60488d7be56c3937b",
+      "16b1a95c7af1148d744b0934d04421ac",
+      "753998ee5ce350d60488d7be56c3937b"
+    ],
+    "estimated_buying_size_score": 4,
+    "buying_size_tier": "Medium"
+  },
+  {
+    "advertiser_name": "Waymo",
+    "advertiser_store_id": "com.waymo.carapp",
+    "advertiser_icon_128": "eb4294bd694296b5_128.png",
+    "advertiser_category": "maps_and_navigation",
+    "advertiser_installs": 2404675,
+    "unique_creatives": 11,
+    "unique_publishers": 31,
+    "first_seen": "2026-11-14T08:25:08.227",
+    "last_seen": "2026-11-30T05:05:09.374",
+    "ad_network_domains": [
+      "google.com"
+    ],
+    "avg_publisher_installs": 10123129.35,
+    "mmp_domains": [
+      "kochava.com"
+    ],
+    "top_md5_hashes": [
+      "486b4fe93eb7602157fa847318674798",
+      "3425d037913ffc315946d92a898d71b6",
+      "dd1d1ba11f3197dd4af20efef3dd6153",
+      "300bc6f9022ed301f2f434ebc8849b72",
+      "dd1d1ba11f3197dd4af20efef3dd6153"
+    ],
+    "estimated_buying_size_score": 2,
+    "buying_size_tier": "Medium"
+  },
+  {
+    "advertiser_name": "Weather Now Launcher - Radar",
+    "advertiser_store_id": "com.eet.weather.launcher",
+    "advertiser_icon_128": "809d57d09de45ab5_128.png",
+    "advertiser_category": "weather",
+    "advertiser_installs": 7206003,
+    "unique_creatives": 11,
+    "unique_publishers": 31,
+    "first_seen": "2026-11-08T04:12:39.196",
+    "last_seen": "2026-11-27T07:11:04.028",
+    "ad_network_domains": [
+      "google.com"
+    ],
+    "avg_publisher_installs": 5404595.94117647,
+    "mmp_domains": [
+      "adjust.com",
+      "singular.net"
+    ],
+    "top_md5_hashes": [
+      "09b581007348e31c3dd1ac943be84878",
+      "70d83126dd9facb680ea3260520b0624",
+      "09b581007348e31c3dd1ac943be84878",
+      "d15c70080effeb0f7f9790760d000fdc",
+      "dae5eaa9c4f0c91dfc78ea07050fe71c"
+    ],
+    "estimated_buying_size_score": 2,
+    "buying_size_tier": "Medium"
+  },
+  {
+    "advertiser_name": "Gymshark: Shop Gym Clothes",
+    "advertiser_store_id": "com.gymshark.store",
+    "advertiser_icon_128": "9a92646d7993969c_128.png",
+    "advertiser_category": "shopping",
+    "advertiser_installs": 2029256,
+    "unique_creatives": 14,
+    "unique_publishers": 29,
+    "first_seen": "2026-11-13T15:26:33.782",
+    "last_seen": "2026-11-29T15:42:36.684",
+    "ad_network_domains": [
+      "google.com"
+    ],
+    "avg_publisher_installs": 6688761.153846154,
+    "mmp_domains": [
+      "appsflyer.com"
+    ],
+    "top_md5_hashes": [
+      "4980518b162d6b7cfa0a310eb6c008b3",
+      "f7d3408d56aec02b271469880eb198d3",
+      "b49c9daf15dd1cec64eb08b4137b492c",
+      "b49c9daf15dd1cec64eb08b4137b492c",
+      "bbe3f7107cbe38acc61c98ee235c2501"
+    ],
+    "estimated_buying_size_score": 2,
+    "buying_size_tier": "Medium"
+  },
+  {
+    "advertiser_name": "Weather Launcher - Live Daily",
+    "advertiser_store_id": "com.climago.weather.launcher",
+    "advertiser_icon_128": "c74b683496907bc7_128.png",
+    "advertiser_category": "weather",
+    "advertiser_installs": 214614,
+    "unique_creatives": 3,
+    "unique_publishers": 29,
+    "first_seen": "2026-11-03T23:59:10.250",
+    "last_seen": "2026-11-27T04:32:13.364",
+    "ad_network_domains": [
+      "google.com"
+    ],
+    "avg_publisher_installs": 3683720.4,
+    "mmp_domains": [
+      "adjust.com"
+    ],
+    "top_md5_hashes": [
+      "900d8f31be41143a233e161d090ffa57",
+      "afbccff094f210641fb999119e9ac2e4",
+      "afbccff094f210641fb999119e9ac2e4",
+      "8a4a4ee34563dc60de3f6f525fe4bb16",
+      "8a4a4ee34563dc60de3f6f525fe4bb16"
+    ],
+    "estimated_buying_size_score": 0,
+    "buying_size_tier": "Medium"
+  },
+  {
+    "advertiser_name": "Languages Translator App",
+    "advertiser_store_id": "com.freevoicetranslator.languagetranslate.speakandtranslate",
+    "advertiser_icon_128": "bf19d060c3c73a8d_128.png",
+    "advertiser_category": "tools",
+    "advertiser_installs": 19363066,
+    "unique_creatives": 10,
+    "unique_publishers": 28,
+    "first_seen": "2026-11-01T14:08:17.430",
+    "last_seen": "2026-11-24T16:59:36.194",
+    "ad_network_domains": [
+      "google.com"
+    ],
+    "avg_publisher_installs": 5491045.382352941,
+    "mmp_domains": [
+      "appmetrica.yandex.com",
+      "appsflyer.com"
+    ],
+    "top_md5_hashes": [
+      "71c1ee8d315f739bd880e7f3b8ec18fc",
+      "71c1ee8d315f739bd880e7f3b8ec18fc",
+      "43ddb6eb97928f8a0e61239a20731520",
+      "cff6905422ad9b2efd3b538942c03a38",
+      "768bc0e16b197543c2b9bd9e537f9824"
+    ],
+    "estimated_buying_size_score": 1,
+    "buying_size_tier": "Medium"
+  },
+  {
+    "advertiser_name": "Archer\u2019s Oath: Exodus",
+    "advertiser_store_id": "com.exodus.qbcd",
+    "advertiser_icon_128": "c4818b5f15755d35_128.png",
+    "advertiser_category": "game_adventure",
+    "advertiser_installs": 36058,
+    "unique_creatives": 6,
+    "unique_publishers": 28,
+    "first_seen": "2026-11-27T09:29:08.460",
+    "last_seen": "2026-11-28T04:18:19.462",
+    "ad_network_domains": [
+      "google.com"
+    ],
+    "avg_publisher_installs": 568381.2352941176,
+    "mmp_domains": [
+      "adjust.com"
+    ],
+    "top_md5_hashes": [
+      "03bdda87fd05d4972bcb808b6acb03a1",
+      "fe919c68a5830b175693ebe987c8a79b",
+      "6b03d307b687f7c630ff7430a86a277b",
+      "8ef400a41c0db0ce56d3ace123f04eb4",
+      "43ec228c377c4821cf0fefcd6057ac9c"
+    ],
+    "estimated_buying_size_score": 0,
+    "buying_size_tier": "Medium"
+  },
+  {
+    "advertiser_name": "UpFoto - AI Photo Enhancer",
+    "advertiser_store_id": "ai.photo.enhancer.photoclear",
+    "advertiser_icon_128": "cfa43027b24f98cd_128.png",
+    "advertiser_category": "photo_and_video",
+    "advertiser_installs": 161642527,
+    "unique_creatives": 12,
+    "unique_publishers": 27,
+    "first_seen": "2026-11-14T21:27:28.539",
+    "last_seen": "2026-11-30T21:23:14.374",
+    "ad_network_domains": [
+      "google.com"
+    ],
+    "avg_publisher_installs": 21681566.2,
+    "mmp_domains": [
+      "adjust.com"
+    ],
+    "top_md5_hashes": [
+      "bcc5d9192e4f6d8057fada043e065ff9",
+      "b871f8283b5f9462c2ac18a795917846",
+      "981ff48d9a780f8bb2e88db6bafb17bc",
+      "981ff48d9a780f8bb2e88db6bafb17bc",
+      "16842d4d53ce1be820c8209068e6a9d9"
+    ],
+    "estimated_buying_size_score": 2,
+    "buying_size_tier": "Medium"
+  },
+  {
+    "advertiser_name": "Dominoes - classic domino game",
+    "advertiser_store_id": "org.sabgames.domino",
+    "advertiser_icon_128": "95943e0e196f51d9_128.png",
+    "advertiser_category": "game_board",
+    "advertiser_installs": 2093308,
+    "unique_creatives": 5,
+    "unique_publishers": 27,
+    "first_seen": "2026-11-10T08:35:11.089",
+    "last_seen": "2026-11-18T18:13:46.604",
+    "ad_network_domains": [
+      "bidease.com",
+      "digitalturbine.com",
+      "google.com",
+      "liftoff.io"
+    ],
+    "avg_publisher_installs": 9957137.255813954,
+    "mmp_domains": [
+      "appmetrica.yandex.com",
+      "appsflyer.com",
+      "devtodev.com",
+      "metrica.yandex.com"
+    ],
+    "top_md5_hashes": [
+      "5d5a52fa5e7ea07d09635226c5b906c3",
+      "d216903a6ae7a858471a738ed17c6bc6",
+      "fc392febaed9905ea3e5cfda05f0e16b",
+      "eabcecd789dbe2b166ffcb45bb3ac3ba",
+      "d216903a6ae7a858471a738ed17c6bc6"
+    ],
+    "estimated_buying_size_score": 1,
+    "buying_size_tier": "Medium"
+  },
+  {
+    "advertiser_name": "Wendy\u2019s",
+    "advertiser_store_id": "com.wendys.nutritiontool",
+    "advertiser_icon_128": "bf3c7545e110b2d2_128.png",
+    "advertiser_category": "food_and_drink",
+    "advertiser_installs": 22320881,
+    "unique_creatives": 10,
+    "unique_publishers": 27,
+    "first_seen": "2026-11-25T03:06:11.811",
+    "last_seen": "2026-11-30T22:32:58.260",
+    "ad_network_domains": [
+      "google.com"
+    ],
+    "avg_publisher_installs": 17838015.862068966,
+    "mmp_domains": [
+      "branch.io"
+    ],
+    "top_md5_hashes": [
+      "b69117ba2a625662b9d677ba40c57ba7",
+      "48f6ccc71b9970652aefdd5832d33c60",
+      "9432c336c4ec8b3556d0ac73ca3f8a51",
+      "97d685a04bbc5049c43f3e54961d7fc2",
+      "b69117ba2a625662b9d677ba40c57ba7"
+    ],
+    "estimated_buying_size_score": 1,
+    "buying_size_tier": "Medium"
+  },
+  {
+    "advertiser_name": "Fruit Diary - Merge & Match 3",
+    "advertiser_store_id": "com.bigcool.puzzle.fruitgenies",
+    "advertiser_icon_128": "c6e4959339d9b82c_128.png",
+    "advertiser_category": "game_casual",
+    "advertiser_installs": 19638845,
+    "unique_creatives": 5,
+    "unique_publishers": 26,
+    "first_seen": "2026-11-02T20:07:49.607",
+    "last_seen": "2026-11-14T06:27:53.325",
+    "ad_network_domains": [
+      "google.com"
+    ],
+    "avg_publisher_installs": 8875915.166666666,
+    "mmp_domains": null,
+    "top_md5_hashes": [
+      "a2656dd8fdec610df6582d7ae9b6d998",
+      "7aebb06acb2b614e1c809511c1f07ba3",
+      "7aebb06acb2b614e1c809511c1f07ba3",
+      "ae4ea3ba3ac13b32d7a69092cffafb17",
+      "dbb34e08ffdb894d6d276798987be583"
+    ],
+    "estimated_buying_size_score": 0,
+    "buying_size_tier": "Medium"
+  }
+]

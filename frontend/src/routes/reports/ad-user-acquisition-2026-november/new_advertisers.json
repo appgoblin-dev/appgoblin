@@ -1,0 +1,1655 @@
+[
+  {
+    "name": "Amochiroom Puzzle: Room Sort",
+    "store_id": "com.gamefactory.roomsort",
+    "store": 1,
+    "category": "game_puzzle",
+    "installs": 3268551,
+    "rating": 4.1232314,
+    "rating_count": 16669,
+    "installs_sum_1w": 1596867,
+    "installs_sum_4w": 3268551.0,
+    "installs_z_score_2w": null,
+    "installs_z_score_4w": null,
+    "release_date": "2026-10-22T00:00:00.000",
+    "icon_128": "ec66b59d916c4b12_128.png",
+    "developer_name": "ABF ALPENHOF",
+    "developer_id": "ABF+ALPENHOF",
+    "ad_supported": true,
+    "in_app_purchases": false,
+    "advertiser_country": "US",
+    "ad_network_names": [
+      "InMobi"
+    ],
+    "ad_network_domains": [
+      "inmobi.com"
+    ],
+    "ad_network_logo_urls": [
+      "company-logos/inmobi.com/logo_200x200.jpeg"
+    ],
+    "mmp_domains": [
+      "appmetrica.yandex.com",
+      "appsflyer.com"
+    ],
+    "creative_count": 1,
+    "md5_hashes": [
+      "a1487f0fe9c033871207aed7087ae7ac"
+    ],
+    "md5_file_extensions": [
+      "mp4"
+    ]
+  },
+  {
+    "name": "Money Manager: Expense Planner",
+    "store_id": "com.money.tracker.budget.planner.expense.manager.saver",
+    "store": 1,
+    "category": "finance",
+    "installs": 2836388,
+    "rating": 4.628276,
+    "rating_count": 5322,
+    "installs_sum_1w": 1241885,
+    "installs_sum_4w": 2825905.0,
+    "installs_z_score_2w": 2.649209561,
+    "installs_z_score_4w": 1.5676382941,
+    "release_date": "2026-10-15T00:00:00.000",
+    "icon_128": "874c38a36dbc72d8_128.png",
+    "developer_name": "SLOW DOWN APP GAMES",
+    "developer_id": "SLOW+DOWN+APP+GAMES",
+    "ad_supported": false,
+    "in_app_purchases": false,
+    "advertiser_country": "BE",
+    "ad_network_names": [
+      "Google"
+    ],
+    "ad_network_domains": [
+      "google.com"
+    ],
+    "ad_network_logo_urls": [
+      "company-logos/google.com/logo_200x200.jpeg"
+    ],
+    "mmp_domains": [
+      "adjust.com",
+      "appsflyer.com"
+    ],
+    "creative_count": 24,
+    "md5_hashes": [
+      "0fbeb85fba063564b2b43ebe824aa779",
+      "16b1a95c7af1148d744b0934d04421ac",
+      "23604287c1fffce87e0c719a86ff3220",
+      "2a913236916253374a75151aae73dbcd",
+      "2bb0c3cc68e3679aa11ed40fabace7ae",
+      "317a56ce59117f09be71a22d813e5496",
+      "480c011619483089dd7189b5fd9d5d93",
+      "4c2ae3facc01fcc950c2c46d8d977e8f",
+      "56612923008a8bdacca8ceafbcd98f14",
+      "62836c7dc21aa9edf748b045c23d0015",
+      "657610b796c83ccfa27dba6b00e21841",
+      "753998ee5ce350d60488d7be56c3937b",
+      "7ef683ce5575c8a35cb17d977526dbcf",
+      "82a05eb1419ae06b6b5701b53d8fc0a6",
+      "87f5d49d53e84c6e5aedf306eff0ce52",
+      "8f0f0cea4b35e9b9fb291b2d191b0ff6",
+      "927e5277210e3c7f8fb134b1bc7b7e7e",
+      "a1ecea44bd384d252ab9bf71b89a3a3e",
+      "ae309750e376ab04ec75c473d8f8e4ad",
+      "b04d30ded97b42df76ee9e788630a22f",
+      "b79537625485cac1ea8bb2ddd38e980c",
+      "bc3b25a5db1b540a6bda4a95c559d7bd",
+      "db72a909f348c026595ae8fbed711ad2",
+      "e0b4b34a55af937568c0ab40b9b5094c",
+      "f9e3dddbd19ec4b75246026d210ee27f"
+    ],
+    "md5_file_extensions": [
+      "jpeg",
+      "webm"
+    ]
+  },
+  {
+    "name": "Live Idol Video Call & Chat",
+    "store_id": "com.fc.live.idol.prank.video.call.chat.phone.fun",
+    "store": 1,
+    "category": "entertainment",
+    "installs": 1853975,
+    "rating": 4.72127,
+    "rating_count": 4110,
+    "installs_sum_1w": 220429,
+    "installs_sum_4w": 1644246.0,
+    "installs_z_score_2w": 0.0361365957,
+    "installs_z_score_4w": 0.7653404054,
+    "release_date": "2026-10-12T00:00:00.000",
+    "icon_128": "8c74bb53c31fc24c_128.png",
+    "developer_name": "Daily Tool Labs",
+    "developer_id": "8079923561240522470",
+    "ad_supported": true,
+    "in_app_purchases": true,
+    "advertiser_country": "VN",
+    "ad_network_names": [
+      "Google"
+    ],
+    "ad_network_domains": [
+      "google.com"
+    ],
+    "ad_network_logo_urls": [
+      "company-logos/google.com/logo_200x200.jpeg"
+    ],
+    "mmp_domains": [
+      "appsflyer.com"
+    ],
+    "creative_count": 3,
+    "md5_hashes": [
+      "5cb296e927517d5514d211b35cf047e3",
+      "797ed6afa2b22779604945770ce40ab2",
+      "edb67422b5d689db379d853f9d0de06e"
+    ],
+    "md5_file_extensions": [
+      "webm"
+    ]
+  },
+  {
+    "name": "Sort Streak: Color Puzzle",
+    "store_id": "com.oakever.sortparade",
+    "store": 1,
+    "category": "game_puzzle",
+    "installs": 1746301,
+    "rating": 4.710263,
+    "rating_count": 70358,
+    "installs_sum_1w": 638305,
+    "installs_sum_4w": 1662473.0,
+    "installs_z_score_2w": 26.7060872512,
+    "installs_z_score_4w": 16.9094975768,
+    "release_date": "2026-09-22T00:00:00.000",
+    "icon_128": "c4856fc17ad435b4_128.png",
+    "developer_name": "Oakever Games",
+    "developer_id": "9154199097976797965",
+    "ad_supported": true,
+    "in_app_purchases": false,
+    "advertiser_country": "SG",
+    "ad_network_names": [
+      "BidEase",
+      "InMobi",
+      "Moloco",
+      "Unity"
+    ],
+    "ad_network_domains": [
+      "bidease.com",
+      "inmobi.com",
+      "moloco.com",
+      "unity.com"
+    ],
+    "ad_network_logo_urls": [
+      "company-logos/bidease.com/logo_200x200.jpeg",
+      "company-logos/inmobi.com/logo_200x200.jpeg",
+      "company-logos/moloco.com/logo_200x200.jpeg",
+      "company-logos/unity.com/logo_200x200.jpeg"
+    ],
+    "mmp_domains": [
+      "appsflyer.com"
+    ],
+    "creative_count": 2,
+    "md5_hashes": [
+      "390a7a9db9f18f50891282d6a227834c",
+      "424aad5f7505c8e7243ee49522a6fe6d"
+    ],
+    "md5_file_extensions": [
+      "jpeg",
+      "mp4"
+    ]
+  },
+  {
+    "name": "Money Manager: Smart Saver",
+    "store_id": "com.money.saver.tracker.budget.planner.expense.manager",
+    "store": 1,
+    "category": "finance",
+    "installs": 996575,
+    "rating": 4.2538915,
+    "rating_count": 1922,
+    "installs_sum_1w": 650861,
+    "installs_sum_4w": 995386.0,
+    "installs_z_score_2w": 6.1968318357,
+    "installs_z_score_4w": 3.313721459,
+    "release_date": "2026-10-14T00:00:00.000",
+    "icon_128": "e0c797785a356992_128.png",
+    "developer_name": "AQUINO TOWING",
+    "developer_id": "AQUINO+TOWING",
+    "ad_supported": true,
+    "in_app_purchases": false,
+    "advertiser_country": "BE",
+    "ad_network_names": [
+      "Google"
+    ],
+    "ad_network_domains": [
+      "google.com"
+    ],
+    "ad_network_logo_urls": [
+      "company-logos/google.com/logo_200x200.jpeg"
+    ],
+    "mmp_domains": [
+      "adjust.com",
+      "appsflyer.com"
+    ],
+    "creative_count": 5,
+    "md5_hashes": [
+      "3dc36cf708ab296313bf40f4317b1e12",
+      "5b0455a42caed1ad744feb41b4177898",
+      "a006612041acbb1b21b244b8df3a673f",
+      "af216fa52639daf14b1588097592bdb0",
+      "b8af1d5d695a100c0f3943f3672dd628"
+    ],
+    "md5_file_extensions": [
+      "webm"
+    ]
+  },
+  {
+    "name": "Rope Sort!",
+    "store_id": "com.nebula.ropesort",
+    "store": 1,
+    "category": "game_puzzle",
+    "installs": 907059,
+    "rating": 4.927865,
+    "rating_count": 27553,
+    "installs_sum_1w": 314461,
+    "installs_sum_4w": 907059.0,
+    "installs_z_score_2w": null,
+    "installs_z_score_4w": null,
+    "release_date": "2026-10-21T00:00:00.000",
+    "icon_128": "9fac80b3f0c5e299_128.png",
+    "developer_name": "Nebula  Studio",
+    "developer_id": "5287763931371703518",
+    "ad_supported": true,
+    "in_app_purchases": false,
+    "advertiser_country": "SG",
+    "ad_network_names": [
+      "Digital Turbine",
+      "Google",
+      "InMobi",
+      "LiftOff",
+      "Moloco"
+    ],
+    "ad_network_domains": [
+      "digitalturbine.com",
+      "google.com",
+      "inmobi.com",
+      "liftoff.io",
+      "moloco.com"
+    ],
+    "ad_network_logo_urls": [
+      "company-logos/digitalturbine.com/logo_200x200.jpeg",
+      "company-logos/google.com/logo_200x200.jpeg",
+      "company-logos/inmobi.com/logo_200x200.jpeg",
+      "company-logos/liftoff.io/logo_200x200.jpeg",
+      "company-logos/moloco.com/logo_200x200.jpeg"
+    ],
+    "mmp_domains": [
+      "appsflyer.com"
+    ],
+    "creative_count": 9,
+    "md5_hashes": [
+      "0f4af35696c469c42f5fe540f801515d",
+      "1f627d5f2cdfde1dc04012b794d65b0a",
+      "5242ae86cca8479f2233c19ce4e7d367",
+      "55e3322a8bd78d89eed09e71e721954b",
+      "837c1522e8500aaa0d2143e408a6d4a9",
+      "9cc5c254b43e02c4badf3a98395456ad",
+      "cc1a64e989eb5f191df2f070b03bad32",
+      "e40c28b7223df9f65227ebf5bb58f2e5",
+      "efa40e91e2e23ad7ba9a988ad86fe505"
+    ],
+    "md5_file_extensions": [
+      "mp4",
+      "png",
+      "webp"
+    ]
+  },
+  {
+    "name": "Runway Star: Dress Up Game",
+    "store_id": "com.casual.fashion.queen.dressup",
+    "store": 1,
+    "category": "game_simulation",
+    "installs": 905397,
+    "rating": null,
+    "rating_count": 282,
+    "installs_sum_1w": 63646,
+    "installs_sum_4w": 704065.0,
+    "installs_z_score_2w": 0.2454419914,
+    "installs_z_score_4w": 0.8492196011,
+    "release_date": "2026-09-26T00:00:00.000",
+    "icon_128": "bc6fdbc4113b6490_128.png",
+    "developer_name": "Pageto Production",
+    "developer_id": "7921823514526345763",
+    "ad_supported": true,
+    "in_app_purchases": false,
+    "advertiser_country": "GB",
+    "ad_network_names": [
+      "Google"
+    ],
+    "ad_network_domains": [
+      "google.com"
+    ],
+    "ad_network_logo_urls": [
+      "company-logos/google.com/logo_200x200.jpeg"
+    ],
+    "mmp_domains": [
+      "appsflyer.com"
+    ],
+    "creative_count": 2,
+    "md5_hashes": [
+      "3a931c47704d89b4130c39f884b51b1a",
+      "81e3110ca1fe30263b7cbb27f7fefab8"
+    ],
+    "md5_file_extensions": [
+      "webm"
+    ]
+  },
+  {
+    "name": "Warhammer 40,000: Boltgun Boom",
+    "store_id": "com.nitrogames.boltgunboom",
+    "store": 1,
+    "category": "game_action",
+    "installs": 834616,
+    "rating": 4.648848,
+    "rating_count": 6229,
+    "installs_sum_1w": 11644,
+    "installs_sum_4w": 33555.0,
+    "installs_z_score_2w": -0.4430480353,
+    "installs_z_score_4w": -0.450950969,
+    "release_date": "2026-09-22T00:00:00.000",
+    "icon_128": "cdda624227b7d889_128.png",
+    "developer_name": "Nitro Games Oyj",
+    "developer_id": "6099360899794058958",
+    "ad_supported": false,
+    "in_app_purchases": true,
+    "advertiser_country": "FI",
+    "ad_network_names": [
+      "Google"
+    ],
+    "ad_network_domains": [
+      "google.com"
+    ],
+    "ad_network_logo_urls": [
+      "company-logos/google.com/logo_200x200.jpeg"
+    ],
+    "mmp_domains": null,
+    "creative_count": 2,
+    "md5_hashes": [
+      "09f7b7f351bf91b4fd6dc163a4036c76",
+      "3745e203b244157e9b2c383b0ba8eaac"
+    ],
+    "md5_file_extensions": [
+      "jpeg"
+    ]
+  },
+  {
+    "name": "Transformers: Eternal War",
+    "store_id": "com.wanda.transformers.gg.am",
+    "store": 1,
+    "category": "game_role_playing",
+    "installs": 769397,
+    "rating": 4.5690722,
+    "rating_count": 9198,
+    "installs_sum_1w": 129010,
+    "installs_sum_4w": 769389.0,
+    "installs_z_score_2w": 316740.7655081582,
+    "installs_z_score_4w": 181570.3659447738,
+    "release_date": "2026-11-11T00:00:00.000",
+    "icon_128": "c5d1522e36772e1a_128.png",
+    "developer_name": "Wanda Cinemas Games",
+    "developer_id": "7874100682194712086",
+    "ad_supported": true,
+    "in_app_purchases": true,
+    "advertiser_country": "HK",
+    "ad_network_names": [
+      "Google"
+    ],
+    "ad_network_domains": [
+      "google.com"
+    ],
+    "ad_network_logo_urls": [
+      "company-logos/google.com/logo_200x200.jpeg"
+    ],
+    "mmp_domains": [
+      "appsflyer.com"
+    ],
+    "creative_count": 1,
+    "md5_hashes": [
+      "2bad19483e1af15b315b0b9011f7189b"
+    ],
+    "md5_file_extensions": [
+      "webm"
+    ]
+  },
+  {
+    "name": "Artoo: How to Draw Together",
+    "store_id": "com.artmate.draw.together.lessons.battle",
+    "store": 1,
+    "category": "art_and_design",
+    "installs": 709506,
+    "rating": 4.6010914,
+    "rating_count": 2114,
+    "installs_sum_1w": 249027,
+    "installs_sum_4w": 579498.0,
+    "installs_z_score_2w": 7.8151747184,
+    "installs_z_score_4w": 4.6107697534,
+    "release_date": "2026-09-25T00:00:00.000",
+    "icon_128": "943e1e277ed060d3_128.png",
+    "developer_name": "lenoox",
+    "developer_id": "lenoox",
+    "ad_supported": true,
+    "in_app_purchases": true,
+    "advertiser_country": "VN",
+    "ad_network_names": [
+      "Google"
+    ],
+    "ad_network_domains": [
+      "google.com"
+    ],
+    "ad_network_logo_urls": [
+      "company-logos/google.com/logo_200x200.jpeg"
+    ],
+    "mmp_domains": [
+      "appsflyer.com"
+    ],
+    "creative_count": 3,
+    "md5_hashes": [
+      "1486fe1b0a143368591cb3d2a4f8f7d3",
+      "5bdcb91cd6d98a725bb91f54d3155cbb",
+      "af1863173f291fe2e6ebc74689721c84"
+    ],
+    "md5_file_extensions": [
+      "webm"
+    ]
+  },
+  {
+    "name": "Squishy Dumpling ASMR Unboxing",
+    "store_id": "com.unboxing.dumpling.squishy.asmr",
+    "store": 1,
+    "category": "game_simulation",
+    "installs": 562390,
+    "rating": 4.6666665,
+    "rating_count": 1065,
+    "installs_sum_1w": 48358,
+    "installs_sum_4w": 324545.0,
+    "installs_z_score_2w": 0.4601944169,
+    "installs_z_score_4w": 0.7175604746,
+    "release_date": "2026-09-28T00:00:00.000",
+    "icon_128": "8a0e8d5dd1b262fc_128.png",
+    "developer_name": "BLACKGEMS GLOBAL JOINT STOCK COMPANY",
+    "developer_id": "6335415397396475534",
+    "ad_supported": true,
+    "in_app_purchases": true,
+    "advertiser_country": "VN",
+    "ad_network_names": [
+      "Google"
+    ],
+    "ad_network_domains": [
+      "google.com"
+    ],
+    "ad_network_logo_urls": [
+      "company-logos/google.com/logo_200x200.jpeg"
+    ],
+    "mmp_domains": [
+      "adjust.com",
+      "appsflyer.com"
+    ],
+    "creative_count": 3,
+    "md5_hashes": [
+      "78e70b36b6317092202b3aa4e7383093",
+      "9edb45a8bd440275f265480e33168f3f",
+      "dda1de2479492e7aeccb4f7e6883c6aa"
+    ],
+    "md5_file_extensions": [
+      "webm"
+    ]
+  },
+  {
+    "name": "Mega Ramp: Car Master Racing",
+    "store_id": "com.partygame.mega.ramp.car.master.racing.game",
+    "store": 1,
+    "category": "game_simulation",
+    "installs": 533794,
+    "rating": null,
+    "rating_count": 178,
+    "installs_sum_1w": 25540,
+    "installs_sum_4w": 422423.0,
+    "installs_z_score_2w": -2.7164580474,
+    "installs_z_score_4w": -0.9089609786,
+    "release_date": "2026-10-14T00:00:00.000",
+    "icon_128": "cf96bf8fb1700a80_128.png",
+    "developer_name": "Party Games!",
+    "developer_id": "Party+Games!",
+    "ad_supported": true,
+    "in_app_purchases": false,
+    "advertiser_country": "NZ",
+    "ad_network_names": [
+      "Google"
+    ],
+    "ad_network_domains": [
+      "google.com"
+    ],
+    "ad_network_logo_urls": [
+      "company-logos/google.com/logo_200x200.jpeg"
+    ],
+    "mmp_domains": [
+      "appsflyer.com"
+    ],
+    "creative_count": 1,
+    "md5_hashes": [
+      "029f76d9e5421bb29b62585747ddf325",
+      "3b1ee0ca3dc4a1f2a266e0b5278f481b"
+    ],
+    "md5_file_extensions": [
+      "webm"
+    ]
+  },
+  {
+    "name": "Drive Horizon: Car Racing",
+    "store_id": "com.drive.horizon.racing3d",
+    "store": 1,
+    "category": "game_racing",
+    "installs": 455393,
+    "rating": 4.0437274,
+    "rating_count": 520,
+    "installs_sum_1w": 190,
+    "installs_sum_4w": 143523.0,
+    "installs_z_score_2w": -1.1749732725,
+    "installs_z_score_4w": -0.6501517983,
+    "release_date": "2026-09-21T00:00:00.000",
+    "icon_128": "f8d40f68fc1381dc_128.png",
+    "developer_name": "THIEN UNG.VN SECURITY SERVICES CO.,LTD",
+    "developer_id": "THIEN+UNG.VN+SECURITY+SERVICES+CO.,LTD",
+    "ad_supported": true,
+    "in_app_purchases": true,
+    "advertiser_country": "VN",
+    "ad_network_names": [
+      "Google"
+    ],
+    "ad_network_domains": [
+      "google.com"
+    ],
+    "ad_network_logo_urls": [
+      "company-logos/google.com/logo_200x200.jpeg"
+    ],
+    "mmp_domains": [
+      "adjust.com"
+    ],
+    "creative_count": 1,
+    "md5_hashes": [
+      "da2338d142a3875f11f1157181b61bba"
+    ],
+    "md5_file_extensions": [
+      "webm"
+    ]
+  },
+  {
+    "name": "Car Crash: Extreme Jump Test",
+    "store_id": "com.car.crash.jump.simulator.game.d09f",
+    "store": 1,
+    "category": "game_racing",
+    "installs": 362077,
+    "rating": 3.5925927,
+    "rating_count": 632,
+    "installs_sum_1w": 33965,
+    "installs_sum_4w": 334790.0,
+    "installs_z_score_2w": 4.5948514939,
+    "installs_z_score_4w": 3.5432017893,
+    "release_date": "2026-10-16T00:00:00.000",
+    "icon_128": "bda6c71dc01169cd_128.png",
+    "developer_name": "LevelXGames",
+    "developer_id": "LevelXGames",
+    "ad_supported": true,
+    "in_app_purchases": false,
+    "advertiser_country": "VN",
+    "ad_network_names": [
+      "Google"
+    ],
+    "ad_network_domains": [
+      "google.com"
+    ],
+    "ad_network_logo_urls": [
+      "company-logos/google.com/logo_200x200.jpeg"
+    ],
+    "mmp_domains": [
+      "appsflyer.com"
+    ],
+    "creative_count": 1,
+    "md5_hashes": [
+      "bcc76c2cc0cfa55760cd8201fe84dbde"
+    ],
+    "md5_file_extensions": [
+      "webm"
+    ]
+  },
+  {
+    "name": "CashFlow: Money Tracker",
+    "store_id": "com.cashflow.budget.expense.tracker",
+    "store": 1,
+    "category": "finance",
+    "installs": 360239,
+    "rating": 4.6666665,
+    "rating_count": 513,
+    "installs_sum_1w": 53828,
+    "installs_sum_4w": 360239.0,
+    "installs_z_score_2w": null,
+    "installs_z_score_4w": null,
+    "release_date": "2026-10-22T00:00:00.000",
+    "icon_128": "e19694599467d176_128.png",
+    "developer_name": "The Nano Dev",
+    "developer_id": "7239138970560149123",
+    "ad_supported": true,
+    "in_app_purchases": false,
+    "advertiser_country": "ID",
+    "ad_network_names": [
+      "Google"
+    ],
+    "ad_network_domains": [
+      "google.com"
+    ],
+    "ad_network_logo_urls": [
+      "company-logos/google.com/logo_200x200.jpeg"
+    ],
+    "mmp_domains": [
+      "adjust.com",
+      "appsflyer.com"
+    ],
+    "creative_count": 2,
+    "md5_hashes": [
+      "7f702c8945b74f416a8bc296750f5b03",
+      "96132bdd2795ce7ee1c2684eada81b7e"
+    ],
+    "md5_file_extensions": [
+      "webm"
+    ]
+  },
+  {
+    "name": "Petit Planet",
+    "store_id": "com.HoYoverse.Planet",
+    "store": 1,
+    "category": "game_simulation",
+    "installs": 351014,
+    "rating": null,
+    "rating_count": 0,
+    "installs_sum_1w": 273006,
+    "installs_sum_4w": 351012.0,
+    "installs_z_score_2w": 328338.0526348079,
+    "installs_z_score_4w": 164170.0285470611,
+    "release_date": "2026-11-24T00:00:00.000",
+    "icon_128": "fabc36c36bc11921_128.png",
+    "developer_name": "COGNOSPHERE PTE. LTD.",
+    "developer_id": "4759911077617645855",
+    "ad_supported": false,
+    "in_app_purchases": true,
+    "advertiser_country": "SG",
+    "ad_network_names": [
+      "Google"
+    ],
+    "ad_network_domains": [
+      "google.com"
+    ],
+    "ad_network_logo_urls": [
+      "company-logos/google.com/logo_200x200.jpeg"
+    ],
+    "mmp_domains": [
+      "appsflyer.com"
+    ],
+    "creative_count": 5,
+    "md5_hashes": [
+      "34e9fd88f07da7cdc8897aed27ffcc26",
+      "3dd260fa0e1620869eb35d3917f56e75",
+      "c4809bc8cbecf3d941b928a2a8d85c23",
+      "cbc6707b91293ed15bc14767ec6b3b57",
+      "e4de28bfcccf5b5f75a6bcc8c28260c9"
+    ],
+    "md5_file_extensions": [
+      "webm"
+    ]
+  },
+  {
+    "name": "IPTV: Smart Player, Online TV",
+    "store_id": "iptv.smart.player.onlinetv",
+    "store": 1,
+    "category": "video_players",
+    "installs": 290916,
+    "rating": 3.488889,
+    "rating_count": 274,
+    "installs_sum_1w": 1273,
+    "installs_sum_4w": 59256.0,
+    "installs_z_score_2w": -1.1222534863,
+    "installs_z_score_4w": -1.0156068986,
+    "release_date": "2026-09-24T00:00:00.000",
+    "icon_128": "c4b5334e9c3963c6_128.png",
+    "developer_name": "Office Master Studio",
+    "developer_id": "Office+Master+Studio",
+    "ad_supported": true,
+    "in_app_purchases": true,
+    "advertiser_country": "VN",
+    "ad_network_names": [
+      "Google"
+    ],
+    "ad_network_domains": [
+      "google.com"
+    ],
+    "ad_network_logo_urls": [
+      "company-logos/google.com/logo_200x200.jpeg"
+    ],
+    "mmp_domains": [
+      "appsflyer.com"
+    ],
+    "creative_count": 1,
+    "md5_hashes": [
+      "1e8f13cc00d4f452fc3e702263e1b24c"
+    ],
+    "md5_file_extensions": [
+      "webm"
+    ]
+  },
+  {
+    "name": "Skincare ASMR: Makeover Spa",
+    "store_id": "com.RC76.skincare.ASMR.makeover.spa",
+    "store": 1,
+    "category": "game_simulation",
+    "installs": 271635,
+    "rating": 4.330413,
+    "rating_count": 2240,
+    "installs_sum_1w": 128249,
+    "installs_sum_4w": 271635.0,
+    "installs_z_score_2w": null,
+    "installs_z_score_4w": null,
+    "release_date": "2026-10-24T00:00:00.000",
+    "icon_128": "994cf4a2346fc297_128.png",
+    "developer_name": "Isandares",
+    "developer_id": "Isandares",
+    "ad_supported": true,
+    "in_app_purchases": false,
+    "advertiser_country": "VN",
+    "ad_network_names": [
+      "Google"
+    ],
+    "ad_network_domains": [
+      "google.com"
+    ],
+    "ad_network_logo_urls": [
+      "company-logos/google.com/logo_200x200.jpeg"
+    ],
+    "mmp_domains": null,
+    "creative_count": 1,
+    "md5_hashes": [
+      "d6a8cfad126da22064249356a0be2814"
+    ],
+    "md5_file_extensions": [
+      "webm"
+    ]
+  },
+  {
+    "name": "Beauty Salon: Makeup & Fashion",
+    "store_id": "com.uchiha.girl.game",
+    "store": 1,
+    "category": "game_casual",
+    "installs": 223968,
+    "rating": null,
+    "rating_count": 1020,
+    "installs_sum_1w": 22609,
+    "installs_sum_4w": 165788.0,
+    "installs_z_score_2w": -0.1724056024,
+    "installs_z_score_4w": 0.4618393158,
+    "release_date": "2026-10-10T00:00:00.000",
+    "icon_128": "f88462877ba15bb4_128.png",
+    "developer_name": "Uchiha Global",
+    "developer_id": "Uchiha+Global",
+    "ad_supported": true,
+    "in_app_purchases": false,
+    "advertiser_country": "MA",
+    "ad_network_names": [
+      "Google"
+    ],
+    "ad_network_domains": [
+      "google.com"
+    ],
+    "ad_network_logo_urls": [
+      "company-logos/google.com/logo_200x200.jpeg"
+    ],
+    "mmp_domains": null,
+    "creative_count": 1,
+    "md5_hashes": [
+      "7c31b06f77821a77b9fd200b59b2839b"
+    ],
+    "md5_file_extensions": [
+      "webm"
+    ]
+  },
+  {
+    "name": "4K Camera - HD Selfie Cam",
+    "store_id": "com.hd.photo.camera.video.editor.app",
+    "store": 1,
+    "category": "tools",
+    "installs": 184248,
+    "rating": 2.8518517,
+    "rating_count": 284,
+    "installs_sum_1w": 45332,
+    "installs_sum_4w": 171459.0,
+    "installs_z_score_2w": 1.6672772185,
+    "installs_z_score_4w": 1.5844146994,
+    "release_date": "2026-09-25T00:00:00.000",
+    "icon_128": "f0ecc5b3146d10cf_128.png",
+    "developer_name": "Alfredo Aviles",
+    "developer_id": "Alfredo+Aviles",
+    "ad_supported": true,
+    "in_app_purchases": false,
+    "advertiser_country": "NO",
+    "ad_network_names": [
+      "Google"
+    ],
+    "ad_network_domains": [
+      "google.com"
+    ],
+    "ad_network_logo_urls": [
+      "company-logos/google.com/logo_200x200.jpeg"
+    ],
+    "mmp_domains": null,
+    "creative_count": 1,
+    "md5_hashes": [
+      "e050bdccca281ab06638f0f2a234855c"
+    ],
+    "md5_file_extensions": [
+      "webm"
+    ]
+  },
+  {
+    "name": "Bend Rush Launcher",
+    "store_id": "com.gamesvalley.bend.rush",
+    "store": 1,
+    "category": "personalization",
+    "installs": 177145,
+    "rating": 4.6883116,
+    "rating_count": 312,
+    "installs_sum_1w": 145673,
+    "installs_sum_4w": 177145.0,
+    "installs_z_score_2w": null,
+    "installs_z_score_4w": null,
+    "release_date": "2026-11-15T00:00:00.000",
+    "icon_128": "f0b519e8e95d188d_128.png",
+    "developer_name": "Games Valley",
+    "developer_id": "Games+Valley",
+    "ad_supported": true,
+    "in_app_purchases": false,
+    "advertiser_country": "PK",
+    "ad_network_names": [
+      "Google",
+      "Unity"
+    ],
+    "ad_network_domains": [
+      "google.com",
+      "unity.com"
+    ],
+    "ad_network_logo_urls": [
+      "company-logos/google.com/logo_200x200.jpeg",
+      "company-logos/unity.com/logo_200x200.jpeg"
+    ],
+    "mmp_domains": [
+      "adjust.com",
+      "appmetrica.yandex.com",
+      "metrica.yandex.com"
+    ],
+    "creative_count": 1,
+    "md5_hashes": [
+      "c6d85b41edba1315a8fd5ebd9fd290fd"
+    ],
+    "md5_file_extensions": [
+      "mp4"
+    ]
+  },
+  {
+    "name": "Fluvsies Care: Mochi",
+    "store_id": "com.tutotoons.app.fluvsiescaremochi",
+    "store": 1,
+    "category": "game_educational",
+    "installs": 161630,
+    "rating": 4.9281044,
+    "rating_count": 996,
+    "installs_sum_1w": 23749,
+    "installs_sum_4w": 102548.0,
+    "installs_z_score_2w": -0.602335997,
+    "installs_z_score_4w": -0.6593439599,
+    "release_date": "2026-10-19T00:00:00.000",
+    "icon_128": "d1df4118544f4fe1_128.png",
+    "developer_name": "TutoTOONS",
+    "developer_id": "6493980387780624296",
+    "ad_supported": true,
+    "in_app_purchases": true,
+    "advertiser_country": "GB",
+    "ad_network_names": [
+      "TutoADS"
+    ],
+    "ad_network_domains": [
+      "tutoads.tv"
+    ],
+    "ad_network_logo_urls": [
+      "company-logos/tutoads.tv/logo_200x200.jpeg"
+    ],
+    "mmp_domains": [
+      "singular.net"
+    ],
+    "creative_count": 6,
+    "md5_hashes": [
+      "12cd2857c14b1663009e16f3d55f0476",
+      "1d789a4eabaf253b03c0e00ddf19e58e",
+      "335b9c884d524b15d67fc62100eaabb0",
+      "7fa22650a9d5c6d26b9a7c6c289c059a",
+      "9da845ee8bd36bfdaa99002b5d312eb4",
+      "b38fa01cfc973f80392abec784123061"
+    ],
+    "md5_file_extensions": [
+      "jpeg",
+      "mp4"
+    ]
+  },
+  {
+    "name": "Jurassic Clash Dinosaur Sim 3D",
+    "store_id": "com.dinojuraasic.carnageattack.primaldinosaurclash.storygame.dinojuraasic.zee",
+    "store": 1,
+    "category": "game_adventure",
+    "installs": 142791,
+    "rating": null,
+    "rating_count": 0,
+    "installs_sum_1w": 11633,
+    "installs_sum_4w": 36220.0,
+    "installs_z_score_2w": -0.5414161922,
+    "installs_z_score_4w": -0.5509424225,
+    "release_date": "2026-10-02T00:00:00.000",
+    "icon_128": "9d97361a79680c6e_128.png",
+    "developer_name": "Big Arbor",
+    "developer_id": "Big+Arbor",
+    "ad_supported": true,
+    "in_app_purchases": true,
+    "advertiser_country": "PK",
+    "ad_network_names": [
+      "Google",
+      "Mobvista"
+    ],
+    "ad_network_domains": [
+      "google.com",
+      "mobvista.com"
+    ],
+    "ad_network_logo_urls": [
+      "company-logos/google.com/logo_200x200.jpeg",
+      "company-logos/mobvista.com/logo_200x200.jpeg"
+    ],
+    "mmp_domains": [
+      "appmetrica.yandex.com"
+    ],
+    "creative_count": 1,
+    "md5_hashes": [
+      "2c2d317f2604f72c7196af15c02a4310"
+    ],
+    "md5_file_extensions": [
+      "mp4"
+    ]
+  },
+  {
+    "name": "PDF Reader: PDF Viewer, Editor",
+    "store_id": "com.ironsteed.pdfreader.viewer.editor",
+    "store": 1,
+    "category": "tools",
+    "installs": 133645,
+    "rating": 3.7,
+    "rating_count": 103,
+    "installs_sum_1w": 50298,
+    "installs_sum_4w": 133645.0,
+    "installs_z_score_2w": 0.9434520715,
+    "installs_z_score_4w": 0.4717260357,
+    "release_date": "2026-10-16T00:00:00.000",
+    "icon_128": "977b5a4f688634b0_128.png",
+    "developer_name": "Ironsteed Studio",
+    "developer_id": "Ironsteed+Studio",
+    "ad_supported": true,
+    "in_app_purchases": true,
+    "advertiser_country": "VN",
+    "ad_network_names": [
+      "Google"
+    ],
+    "ad_network_domains": [
+      "google.com"
+    ],
+    "ad_network_logo_urls": [
+      "company-logos/google.com/logo_200x200.jpeg"
+    ],
+    "mmp_domains": [
+      "appsflyer.com"
+    ],
+    "creative_count": 1,
+    "md5_hashes": [
+      "320985d27564872dc3e49466759f8201"
+    ],
+    "md5_file_extensions": [
+      "jpeg"
+    ]
+  },
+  {
+    "name": "Palm Reader & Daily Horoscope",
+    "store_id": "com.daily.horoscope.palmreader",
+    "store": 1,
+    "category": "lifestyle",
+    "installs": 120859,
+    "rating": 4.5982146,
+    "rating_count": 256,
+    "installs_sum_1w": 19915,
+    "installs_sum_4w": 120859.0,
+    "installs_z_score_2w": null,
+    "installs_z_score_4w": null,
+    "release_date": "2026-10-21T00:00:00.000",
+    "icon_128": "cdb3328c8f313ccc_128.png",
+    "developer_name": "Nympt Dev Studio",
+    "developer_id": "Nympt+Dev+Studio",
+    "ad_supported": true,
+    "in_app_purchases": false,
+    "advertiser_country": "VN",
+    "ad_network_names": [
+      "Google"
+    ],
+    "ad_network_domains": [
+      "google.com"
+    ],
+    "ad_network_logo_urls": [
+      "company-logos/google.com/logo_200x200.jpeg"
+    ],
+    "mmp_domains": [
+      "adjust.com",
+      "appsflyer.com"
+    ],
+    "creative_count": 1,
+    "md5_hashes": [
+      "2d92ccc6b5b4e6c541979ad0006a4467"
+    ],
+    "md5_file_extensions": [
+      "webm"
+    ]
+  },
+  {
+    "name": "Delivery Life: Simulator City",
+    "store_id": "com.delivery.life.simulator.city.game",
+    "store": 1,
+    "category": "game_simulation",
+    "installs": 114529,
+    "rating": null,
+    "rating_count": 0,
+    "installs_sum_1w": 58191,
+    "installs_sum_4w": 114529.0,
+    "installs_z_score_2w": null,
+    "installs_z_score_4w": null,
+    "release_date": "2026-10-29T00:00:00.000",
+    "icon_128": "a7929ecdc3c442e3_128.png",
+    "developer_name": "Dede Gunawan Studio",
+    "developer_id": "Dede+Gunawan+Studio",
+    "ad_supported": true,
+    "in_app_purchases": false,
+    "advertiser_country": "VN",
+    "ad_network_names": [
+      "Google"
+    ],
+    "ad_network_domains": [
+      "google.com"
+    ],
+    "ad_network_logo_urls": [
+      "company-logos/google.com/logo_200x200.jpeg"
+    ],
+    "mmp_domains": [
+      "adjust.com"
+    ],
+    "creative_count": 2,
+    "md5_hashes": [
+      "b1d8037b9270d7ea5759d2cbdc7a2a39",
+      "b232e5d1653118f7c7e657668ddecb7f"
+    ],
+    "md5_file_extensions": [
+      "webm"
+    ]
+  },
+  {
+    "name": "Goal Bender: Soccer Trick Shot",
+    "store_id": "com.casual.shot.soccer",
+    "store": 1,
+    "category": "game_simulation",
+    "installs": 91279,
+    "rating": null,
+    "rating_count": 571,
+    "installs_sum_1w": 8157,
+    "installs_sum_4w": 50984.0,
+    "installs_z_score_2w": -7.2050249118,
+    "installs_z_score_4w": -5.0324705517,
+    "release_date": "2026-10-05T00:00:00.000",
+    "icon_128": "b70c68f341c19e73_128.png",
+    "developer_name": "Grantberru",
+    "developer_id": "Grantberru",
+    "ad_supported": true,
+    "in_app_purchases": false,
+    "advertiser_country": "VN",
+    "ad_network_names": [
+      "Google"
+    ],
+    "ad_network_domains": [
+      "google.com"
+    ],
+    "ad_network_logo_urls": [
+      "company-logos/google.com/logo_200x200.jpeg"
+    ],
+    "mmp_domains": null,
+    "creative_count": 2,
+    "md5_hashes": [
+      "40c4b8421fca389f54a76a9247caadf4",
+      "6fcc4501ac4f1aab555db296d324c5ed"
+    ],
+    "md5_file_extensions": [
+      "jpeg",
+      "webm"
+    ]
+  },
+  {
+    "name": "ScanUltra:QR & Barcode Scanner",
+    "store_id": "com.iw.scan.ultra.aos",
+    "store": 1,
+    "category": "tools",
+    "installs": 90732,
+    "rating": 4.3062654,
+    "rating_count": 3416,
+    "installs_sum_1w": 21749,
+    "installs_sum_4w": 89027.0,
+    "installs_z_score_2w": 4.4474775813,
+    "installs_z_score_4w": 3.4984443085,
+    "release_date": "2026-10-22T00:00:00.000",
+    "icon_128": "87ab382d0fea18ec_128.png",
+    "developer_name": "ideas wonderful",
+    "developer_id": "8588682352479970810",
+    "ad_supported": true,
+    "in_app_purchases": false,
+    "advertiser_country": "HK",
+    "ad_network_names": [
+      "Google"
+    ],
+    "ad_network_domains": [
+      "google.com"
+    ],
+    "ad_network_logo_urls": [
+      "company-logos/google.com/logo_200x200.jpeg"
+    ],
+    "mmp_domains": null,
+    "creative_count": 1,
+    "md5_hashes": [
+      "9dd0feec054bb117db9f2cf08677ebaa"
+    ],
+    "md5_file_extensions": [
+      "webm"
+    ]
+  },
+  {
+    "name": "Dumpling Trade 3D: Fidget Toys",
+    "store_id": "com.casual.unboxing.asmr.master",
+    "store": 1,
+    "category": "game_simulation",
+    "installs": 87869,
+    "rating": null,
+    "rating_count": 240,
+    "installs_sum_1w": 7816,
+    "installs_sum_4w": 51154.0,
+    "installs_z_score_2w": 1.6963855161,
+    "installs_z_score_4w": 0.6005895889,
+    "release_date": "2026-09-27T00:00:00.000",
+    "icon_128": "85cd196750bc67ca_128.png",
+    "developer_name": "smartsolution",
+    "developer_id": "smartsolution",
+    "ad_supported": true,
+    "in_app_purchases": false,
+    "advertiser_country": "EG",
+    "ad_network_names": [
+      "Google"
+    ],
+    "ad_network_domains": [
+      "google.com"
+    ],
+    "ad_network_logo_urls": [
+      "company-logos/google.com/logo_200x200.jpeg"
+    ],
+    "mmp_domains": null,
+    "creative_count": 2,
+    "md5_hashes": [
+      "2acc5177bb8889d862acb6be9f39f87d",
+      "e3308d8adb169b4a4276190b59a18a6d"
+    ],
+    "md5_file_extensions": [
+      "webm"
+    ]
+  },
+  {
+    "name": "PDF Reader: Scan & Edit",
+    "store_id": "com.pdf.reader.ebook.library.pages.reading",
+    "store": 1,
+    "category": "tools",
+    "installs": 84654,
+    "rating": null,
+    "rating_count": 0,
+    "installs_sum_1w": 12348,
+    "installs_sum_4w": 70470.0,
+    "installs_z_score_2w": 0.558645837,
+    "installs_z_score_4w": 0.5152887969,
+    "release_date": "2026-10-16T00:00:00.000",
+    "icon_128": "c2e93d9630dad265_128.png",
+    "developer_name": "Code Dao",
+    "developer_id": "Code+Dao",
+    "ad_supported": true,
+    "in_app_purchases": false,
+    "advertiser_country": "VN",
+    "ad_network_names": [
+      "Google"
+    ],
+    "ad_network_domains": [
+      "google.com"
+    ],
+    "ad_network_logo_urls": [
+      "company-logos/google.com/logo_200x200.jpeg"
+    ],
+    "mmp_domains": null,
+    "creative_count": 1,
+    "md5_hashes": [
+      "1173d75e6fc153817b5ede2427b1a7b2",
+      "e93db2b09bc877b7b242748ff1e3b78a"
+    ],
+    "md5_file_extensions": [
+      "webm"
+    ]
+  },
+  {
+    "name": "Magic Quiz: Trivia Games",
+    "store_id": "com.mnogoteams.magicquiz",
+    "store": 1,
+    "category": "game_trivia",
+    "installs": 83784,
+    "rating": 4.831921,
+    "rating_count": 4788,
+    "installs_sum_1w": 24842,
+    "installs_sum_4w": 79650.0,
+    "installs_z_score_2w": 6.2522180853,
+    "installs_z_score_4w": 4.004318943,
+    "release_date": "2026-10-19T00:00:00.000",
+    "icon_128": "91543faa052577dc_128.png",
+    "developer_name": "Quiz & Trivia Games by Mno Go Apps",
+    "developer_id": "9056550580313191506",
+    "ad_supported": true,
+    "in_app_purchases": true,
+    "advertiser_country": "CY",
+    "ad_network_names": [
+      "Google"
+    ],
+    "ad_network_domains": [
+      "google.com"
+    ],
+    "ad_network_logo_urls": [
+      "company-logos/google.com/logo_200x200.jpeg"
+    ],
+    "mmp_domains": [
+      "adjust.com",
+      "appmetrica.yandex.com",
+      "metrica.yandex.com"
+    ],
+    "creative_count": 4,
+    "md5_hashes": [
+      "0a523d1fb9446a76cd998f81fb049b6f",
+      "31ece4dd5c1d514f670d9b299075cc65",
+      "8d23314118a2610721430e432b185199",
+      "afdd0fdf0dde2dfcef79bc3a7e17e600"
+    ],
+    "md5_file_extensions": [
+      "webm"
+    ]
+  },
+  {
+    "name": "Anime Shimeji Screen Pets",
+    "store_id": "com.anime.shimeji.pets.cosmos.onscreen",
+    "store": 1,
+    "category": "personalization",
+    "installs": 78272,
+    "rating": 4.7198286,
+    "rating_count": 731,
+    "installs_sum_1w": 17350,
+    "installs_sum_4w": 75890.0,
+    "installs_z_score_2w": 12.2031784165,
+    "installs_z_score_4w": 9.9044827769,
+    "release_date": "2026-10-15T00:00:00.000",
+    "icon_128": "fcb2854819edc6c6_128.png",
+    "developer_name": "Universal Engineering Development Limited",
+    "developer_id": "Universal+Engineering+Development+Limited",
+    "ad_supported": true,
+    "in_app_purchases": true,
+    "advertiser_country": "HK",
+    "ad_network_names": [
+      "Google"
+    ],
+    "ad_network_domains": [
+      "google.com"
+    ],
+    "ad_network_logo_urls": [
+      "company-logos/google.com/logo_200x200.jpeg"
+    ],
+    "mmp_domains": null,
+    "creative_count": 1,
+    "md5_hashes": [
+      "9607abc721ec51efb68cef78906d89f5"
+    ],
+    "md5_file_extensions": [
+      "webm"
+    ]
+  },
+  {
+    "name": "Ball Blocks",
+    "store_id": "games.thinking.ballblocks",
+    "store": 1,
+    "category": "game_puzzle",
+    "installs": 74847,
+    "rating": 2.2571428,
+    "rating_count": 28,
+    "installs_sum_1w": 27049,
+    "installs_sum_4w": 74847.0,
+    "installs_z_score_2w": null,
+    "installs_z_score_4w": null,
+    "release_date": "2026-10-19T00:00:00.000",
+    "icon_128": "b890c66f9338cee8_128.png",
+    "developer_name": "Thinking Games Inc.",
+    "developer_id": "Thinking+Games+Inc.",
+    "ad_supported": true,
+    "in_app_purchases": true,
+    "advertiser_country": "US",
+    "ad_network_names": [
+      "Google",
+      "Unity"
+    ],
+    "ad_network_domains": [
+      "google.com",
+      "unity.com"
+    ],
+    "ad_network_logo_urls": [
+      "company-logos/google.com/logo_200x200.jpeg",
+      "company-logos/unity.com/logo_200x200.jpeg"
+    ],
+    "mmp_domains": null,
+    "creative_count": 1,
+    "md5_hashes": [
+      "38d31587ac8b5a4789116b99490d3e52"
+    ],
+    "md5_file_extensions": [
+      "mp4"
+    ]
+  },
+  {
+    "name": "Help & Rescue (Snowpine Lane)",
+    "store_id": "com.topgamesinc.snowpinelane",
+    "store": 1,
+    "category": "game_casual",
+    "installs": 70603,
+    "rating": 4.647922,
+    "rating_count": 558,
+    "installs_sum_1w": 51794,
+    "installs_sum_4w": 70603.0,
+    "installs_z_score_2w": null,
+    "installs_z_score_4w": null,
+    "release_date": "2026-11-18T00:00:00.000",
+    "icon_128": "d85b24441afd7b1c_128.png",
+    "developer_name": "TG Inc.",
+    "developer_id": "8247472115258417018",
+    "ad_supported": true,
+    "in_app_purchases": true,
+    "advertiser_country": "WS",
+    "ad_network_names": [
+      "Google",
+      "Unity"
+    ],
+    "ad_network_domains": [
+      "google.com",
+      "unity.com"
+    ],
+    "ad_network_logo_urls": [
+      "company-logos/google.com/logo_200x200.jpeg",
+      "company-logos/unity.com/logo_200x200.jpeg"
+    ],
+    "mmp_domains": [
+      "adjust.com"
+    ],
+    "creative_count": 2,
+    "md5_hashes": [
+      "35bf000c6ac7a54c349a1bfeb3713c7e",
+      "ab244d2d16f81891653ad0b629a36809"
+    ],
+    "md5_file_extensions": [
+      "mp4"
+    ]
+  },
+  {
+    "name": "AuraFlux - Image & Video Maker",
+    "store_id": "com.flux.video.auraflux",
+    "store": 1,
+    "category": "entertainment",
+    "installs": 58379,
+    "rating": null,
+    "rating_count": 0,
+    "installs_sum_1w": 15514,
+    "installs_sum_4w": 54968.0,
+    "installs_z_score_2w": 6.9007053653,
+    "installs_z_score_4w": 4.5941415181,
+    "release_date": "2026-10-05T00:00:00.000",
+    "icon_128": "c71d3ce03367cc19_128.png",
+    "developer_name": "Perawat 24",
+    "developer_id": "Perawat+24",
+    "ad_supported": false,
+    "in_app_purchases": true,
+    "advertiser_country": "US",
+    "ad_network_names": [
+      "Google"
+    ],
+    "ad_network_domains": [
+      "google.com"
+    ],
+    "ad_network_logo_urls": [
+      "company-logos/google.com/logo_200x200.jpeg"
+    ],
+    "mmp_domains": [
+      "appsflyer.com"
+    ],
+    "creative_count": 2,
+    "md5_hashes": [
+      "0cb3bd1aa0a7db97c53a005b918d7c21",
+      "69aee81722f14570bd3a2eafb5653594"
+    ],
+    "md5_file_extensions": [
+      "jpeg"
+    ]
+  },
+  {
+    "name": "Yummy Cooking: Sushi & Burger",
+    "store_id": "com.tutotoons.app.yummycookingsushiburger",
+    "store": 1,
+    "category": "game_educational",
+    "installs": 56866,
+    "rating": 4.8451505,
+    "rating_count": 500,
+    "installs_sum_1w": 2380,
+    "installs_sum_4w": 11278.0,
+    "installs_z_score_2w": -0.4440443701,
+    "installs_z_score_4w": -0.4822910212,
+    "release_date": "2026-10-07T00:00:00.000",
+    "icon_128": "c0d64e6b430f3c7c_128.png",
+    "developer_name": "TutoTOONS",
+    "developer_id": "6493980387780624296",
+    "ad_supported": true,
+    "in_app_purchases": true,
+    "advertiser_country": "GB",
+    "ad_network_names": [
+      "TutoADS"
+    ],
+    "ad_network_domains": [
+      "tutoads.tv"
+    ],
+    "ad_network_logo_urls": [
+      "company-logos/tutoads.tv/logo_200x200.jpeg"
+    ],
+    "mmp_domains": [
+      "singular.net"
+    ],
+    "creative_count": 2,
+    "md5_hashes": [
+      "03fdc855b82441e1a90b692d424940cf",
+      "7db1ddde68cf828fe7c3d5d215802d3d"
+    ],
+    "md5_file_extensions": [
+      "jpeg"
+    ]
+  },
+  {
+    "name": "Tie Dye Phone Case DIY ASMR",
+    "store_id": "com.phonecase.diy.master",
+    "store": 1,
+    "category": "game_simulation",
+    "installs": 40634,
+    "rating": null,
+    "rating_count": 0,
+    "installs_sum_1w": 8098,
+    "installs_sum_4w": 37048.0,
+    "installs_z_score_2w": 1.1479430183,
+    "installs_z_score_4w": 1.1909170936,
+    "release_date": "2026-10-06T00:00:00.000",
+    "icon_128": "ff95c2e3d0e95090_128.png",
+    "developer_name": "Grantberru",
+    "developer_id": "Grantberru",
+    "ad_supported": true,
+    "in_app_purchases": false,
+    "advertiser_country": "VN",
+    "ad_network_names": [
+      "Google"
+    ],
+    "ad_network_domains": [
+      "google.com"
+    ],
+    "ad_network_logo_urls": [
+      "company-logos/google.com/logo_200x200.jpeg"
+    ],
+    "mmp_domains": null,
+    "creative_count": 1,
+    "md5_hashes": [
+      "0e34f5e3b736a20d21ca9361e6a75bc4"
+    ],
+    "md5_file_extensions": [
+      "webm"
+    ]
+  },
+  {
+    "name": "Video Me: AI Video Maker",
+    "store_id": "com.mevideo.meapp",
+    "store": 1,
+    "category": "art_and_design",
+    "installs": 35552,
+    "rating": 3.2666667,
+    "rating_count": 56,
+    "installs_sum_1w": 27990,
+    "installs_sum_4w": 35552.0,
+    "installs_z_score_2w": null,
+    "installs_z_score_4w": null,
+    "release_date": "2026-10-21T00:00:00.000",
+    "icon_128": "97a669595a4687a5_128.png",
+    "developer_name": "Uddin Enterprise",
+    "developer_id": "Uddin+Enterprise",
+    "ad_supported": true,
+    "in_app_purchases": true,
+    "advertiser_country": "BD",
+    "ad_network_names": [
+      "Google"
+    ],
+    "ad_network_domains": [
+      "google.com"
+    ],
+    "ad_network_logo_urls": [
+      "company-logos/google.com/logo_200x200.jpeg"
+    ],
+    "mmp_domains": [
+      "singular.net"
+    ],
+    "creative_count": 1,
+    "md5_hashes": [
+      "d1ade2067f1248bf469d9a7327982c39"
+    ],
+    "md5_file_extensions": [
+      "webm"
+    ]
+  },
+  {
+    "name": "ONE PIECE: Grand Gourmet",
+    "store_id": "com.bandainamcoent.op_restaurant",
+    "store": 1,
+    "category": "game_simulation",
+    "installs": 30573,
+    "rating": 4.6297436,
+    "rating_count": 1979,
+    "installs_sum_1w": 1923,
+    "installs_sum_4w": 12152.0,
+    "installs_z_score_2w": -0.2588087083,
+    "installs_z_score_4w": -0.0440193872,
+    "release_date": "2026-10-21T00:00:00.000",
+    "icon_128": "a4ab5c56439ce33c_128.png",
+    "developer_name": "Bandai Namco Entertainment Inc.",
+    "developer_id": "Bandai+Namco+Entertainment+Inc.",
+    "ad_supported": false,
+    "in_app_purchases": false,
+    "advertiser_country": "JP",
+    "ad_network_names": [
+      "Google"
+    ],
+    "ad_network_domains": [
+      "google.com"
+    ],
+    "ad_network_logo_urls": [
+      "company-logos/google.com/logo_200x200.jpeg"
+    ],
+    "mmp_domains": null,
+    "creative_count": 1,
+    "md5_hashes": [
+      "8c6d2b01456a1d87dee8f02ed7a286ac"
+    ],
+    "md5_file_extensions": [
+      "jpeg"
+    ]
+  },
+  {
+    "name": "Cash Arcade: Skill-Based Games",
+    "store_id": "com.papayastars.playon",
+    "store": 1,
+    "category": "game_casual",
+    "installs": 25260,
+    "rating": 3.4314466,
+    "rating_count": 49,
+    "installs_sum_1w": 5491,
+    "installs_sum_4w": 20180.0,
+    "installs_z_score_2w": 1.2254693925,
+    "installs_z_score_4w": 0.6113669849,
+    "release_date": "2026-10-14T00:00:00.000",
+    "icon_128": "eca4b19bc66cdc88_128.png",
+    "developer_name": "Papaya Stars",
+    "developer_id": "Papaya+Stars",
+    "ad_supported": false,
+    "in_app_purchases": true,
+    "advertiser_country": "IL",
+    "ad_network_names": [
+      "Google",
+      "Unity"
+    ],
+    "ad_network_domains": [
+      "google.com",
+      "unity.com"
+    ],
+    "ad_network_logo_urls": [
+      "company-logos/google.com/logo_200x200.jpeg",
+      "company-logos/unity.com/logo_200x200.jpeg"
+    ],
+    "mmp_domains": null,
+    "creative_count": 2,
+    "md5_hashes": [
+      "0c583fa78c0cf53b464b87c79f0f1bef",
+      "3b4582c64f22c7cd220d2552d736217d"
+    ],
+    "md5_file_extensions": [
+      "mp4"
+    ]
+  }
+]
