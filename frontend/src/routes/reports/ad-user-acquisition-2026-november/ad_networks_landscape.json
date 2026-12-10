@@ -1,0 +1,219 @@
+[
+  {
+    "ad_network_name": "Google",
+    "ad_network_domain": "google.com",
+    "company_logo_url": "company-logos/google.com/logo_200x200.jpeg",
+    "all_domains": [
+      "google.com",
+      "youtube.com"
+    ],
+    "publisher_count": 9186,
+    "creatives_count": 5919,
+    "advertiser_count": 1061,
+    "advertiser_count_strong": 742,
+    "advertiser_count_weak": 663
+  },
+  {
+    "ad_network_name": "Affle",
+    "ad_network_domain": "affle.com",
+    "company_logo_url": "company-logos/affle.com/logo_200x200.jpeg",
+    "all_domains": [
+      "appnext.com",
+      "jampp.com",
+      "revx.io",
+      "youappi.com"
+    ],
+    "publisher_count": 1499,
+    "creatives_count": 135,
+    "advertiser_count": 23,
+    "advertiser_count_strong": 6,
+    "advertiser_count_weak": 17
+  },
+  {
+    "ad_network_name": "Moloco",
+    "ad_network_domain": "moloco.com",
+    "company_logo_url": "company-logos/moloco.com/logo_200x200.jpeg",
+    "all_domains": [
+      "moloco.com"
+    ],
+    "publisher_count": 1180,
+    "creatives_count": 567,
+    "advertiser_count": 39,
+    "advertiser_count_strong": 39,
+    "advertiser_count_weak": 0
+  },
+  {
+    "ad_network_name": "AppLovin",
+    "ad_network_domain": "applovin.com",
+    "company_logo_url": "company-logos/applovin.com/logo_200x200.jpeg",
+    "all_domains": [
+      "applovin.com"
+    ],
+    "publisher_count": 1107,
+    "creatives_count": 2246,
+    "advertiser_count": 0,
+    "advertiser_count_strong": 0,
+    "advertiser_count_weak": 0
+  },
+  {
+    "ad_network_name": "LiftOff",
+    "ad_network_domain": "liftoff.io",
+    "company_logo_url": "company-logos/liftoff.io/logo_200x200.jpeg",
+    "all_domains": [
+      "liftoff.io",
+      "vungle.com"
+    ],
+    "publisher_count": 1027,
+    "creatives_count": 325,
+    "advertiser_count": 40,
+    "advertiser_count_strong": 40,
+    "advertiser_count_weak": 0
+  },
+  {
+    "ad_network_name": "Digital Turbine",
+    "ad_network_domain": "digitalturbine.com",
+    "company_logo_url": "company-logos/digitalturbine.com/logo_200x200.jpeg",
+    "all_domains": [
+      "appreciate.mobi",
+      "fyber.com"
+    ],
+    "publisher_count": 955,
+    "creatives_count": 517,
+    "advertiser_count": 69,
+    "advertiser_count_strong": 69,
+    "advertiser_count_weak": 0
+  },
+  {
+    "ad_network_name": "Unity",
+    "ad_network_domain": "unity.com",
+    "company_logo_url": "company-logos/unity.com/logo_200x200.jpeg",
+    "all_domains": [
+      "tapjoy.com",
+      "unity.com",
+      "unity3d.com"
+    ],
+    "publisher_count": 914,
+    "creatives_count": 445,
+    "advertiser_count": 76,
+    "advertiser_count_strong": 76,
+    "advertiser_count_weak": 0
+  },
+  {
+    "ad_network_name": "Mobvista",
+    "ad_network_domain": "mobvista.com",
+    "company_logo_url": "company-logos/mobvista.com/logo_200x200.jpeg",
+    "all_domains": [
+      "mintegral.com"
+    ],
+    "publisher_count": 888,
+    "creatives_count": 372,
+    "advertiser_count": 63,
+    "advertiser_count_strong": 63,
+    "advertiser_count_weak": 0
+  },
+  {
+    "ad_network_name": "InMobi",
+    "ad_network_domain": "inmobi.com",
+    "company_logo_url": "company-logos/inmobi.com/logo_200x200.jpeg",
+    "all_domains": [
+      "inmobi.com"
+    ],
+    "publisher_count": 577,
+    "creatives_count": 286,
+    "advertiser_count": 20,
+    "advertiser_count_strong": 20,
+    "advertiser_count_weak": 0
+  },
+  {
+    "ad_network_name": "BidEase",
+    "ad_network_domain": "bidease.com",
+    "company_logo_url": "company-logos/bidease.com/logo_200x200.jpeg",
+    "all_domains": [
+      "bidease.com"
+    ],
+    "publisher_count": 558,
+    "creatives_count": 149,
+    "advertiser_count": 15,
+    "advertiser_count_strong": 15,
+    "advertiser_count_weak": 0
+  },
+  {
+    "ad_network_name": "Appodeal",
+    "ad_network_domain": "appodeal.com",
+    "company_logo_url": "company-logos/appodeal.com/logo_200x200.jpeg",
+    "all_domains": [
+      "appodeal.com",
+      "bidmachine.io"
+    ],
+    "publisher_count": 482,
+    "creatives_count": 319,
+    "advertiser_count": 36,
+    "advertiser_count_strong": 36,
+    "advertiser_count_weak": 9
+  },
+  {
+    "ad_network_name": "Adikteev",
+    "ad_network_domain": "adikteev.com",
+    "company_logo_url": "company-logos/adikteev.com/logo_200x200.jpeg",
+    "all_domains": [
+      "adikteev.com"
+    ],
+    "publisher_count": 398,
+    "creatives_count": 50,
+    "advertiser_count": 3,
+    "advertiser_count_strong": 3,
+    "advertiser_count_weak": 0
+  },
+  {
+    "ad_network_name": "Smadex",
+    "ad_network_domain": "smadex.com",
+    "company_logo_url": "company-logos/smadex.com/logo_200x200.jpeg",
+    "all_domains": [
+      "smadex.com"
+    ],
+    "publisher_count": 321,
+    "creatives_count": 51,
+    "advertiser_count": 3,
+    "advertiser_count_strong": 3,
+    "advertiser_count_weak": 0
+  },
+  {
+    "ad_network_name": "Yandex",
+    "ad_network_domain": "yandex.com",
+    "company_logo_url": "company-logos/yandex.com/logo_200x200.jpeg",
+    "all_domains": [
+      "yandex.com"
+    ],
+    "publisher_count": 281,
+    "creatives_count": 793,
+    "advertiser_count": 136,
+    "advertiser_count_strong": 63,
+    "advertiser_count_weak": 109
+  },
+  {
+    "ad_network_name": "Bigabid",
+    "ad_network_domain": "bigabid.com",
+    "company_logo_url": "company-logos/bigabid.com/logo_200x200.jpeg",
+    "all_domains": [
+      "bigabid.com"
+    ],
+    "publisher_count": 142,
+    "creatives_count": 25,
+    "advertiser_count": 8,
+    "advertiser_count_strong": 8,
+    "advertiser_count_weak": 0
+  },
+  {
+    "ad_network_name": "Criteo",
+    "ad_network_domain": "criteo.com",
+    "company_logo_url": "company-logos/criteo.com/logo_200x200.jpeg",
+    "all_domains": [
+      "criteo.com"
+    ],
+    "publisher_count": 116,
+    "creatives_count": 111,
+    "advertiser_count": 1,
+    "advertiser_count_strong": 1,
+    "advertiser_count_weak": 0
+  }
+]
