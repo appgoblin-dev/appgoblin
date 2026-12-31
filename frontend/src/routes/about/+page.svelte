@@ -169,7 +169,8 @@
 			</a>
 			<p>
 				Join AppGoblin's Discord to connect with the AppGoblin community or to DM me. Feel free to
-				give feedback or request new features. You can also visit the <a href="/contact">/contact</a>
+				give feedback or request new features. You can also visit the <a href="/contact">/contact</a
+				>
 				page for email and other ways to get in touch.
 			</p>
 		</div>
