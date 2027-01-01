@@ -49,8 +49,8 @@ class PostgresCon:
                 db_uri,
                 pool_pre_ping=True,
                 pool_recycle=1000,
-                pool_size=10,
-                max_overflow=5,
+                pool_size=8,
+                max_overflow=2,
                 pool_timeout=20,
                 connect_args={
                     "connect_timeout": 15,

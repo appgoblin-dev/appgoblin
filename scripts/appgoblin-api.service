@@ -9,7 +9,7 @@ RuntimeDirectory=uvicorn
 WorkingDirectory=/home/goblin/appgoblin/backend
 Environment=PYTHONUNBUFFERED=1
 ExecStart=/home/goblin/venvs/appgoblin-env/bin/uvicorn \
-    --workers 4 \
+    --workers 6 \
     --host 127.0.0.1 \
     --port 8000 \
     --timeout-graceful-shutdown 35 \
